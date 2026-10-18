@@ -6,6 +6,7 @@
   <description>Provides optional Fallout-flavored pre-War car branding for Vanilla Vehicles Expanded and its add-ons, renaming supported vehicles and upgrades to match Chryslus and Corvega aesthetics when those mods are active.</description>
   <supportedVersions>
     <li>1.6</li>
+    <li>1.7</li>
   </supportedVersions>
   <loadAfter>
     <li>OskarPotocki.VanillaVehiclesExpanded</li>

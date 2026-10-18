@@ -15,7 +15,7 @@
 		</graphicData>
 		<uiIconPath>FIP-RobCo/Buildings/UndergroundMechanicalLair/MechGestator_MenuIcon</uiIconPath>
 		<uiIconScale>1.5</uiIconScale>
-		<rotatable>false</rotatable>
+		<rotatable>true</rotatable>
 		<defaultPlacingRot>North</defaultPlacingRot>
 		<interactionCellOffset>(0,0,-3)</interactionCellOffset>
 		<statBases>
@@ -91,9 +91,13 @@
 		</building>
 		<recipes>
 			<li>RobCo_RestoreLibertyPrime</li>
+			<li>RobCo_RepairLibertyPrime</li>
 			<li>RobCo_RestoreWarMachine</li>
+			<li>RobCo_RepairWarMachine</li>
 			<li>RobCo_Pacificator_Recipe</li>
+			<li>RobCo_RepairPacificator</li>
 			<li>RobCo_RoboScorpionQueen_Recipe</li>
+			<li>RobCo_RepairRoboScorpionQueen</li>
 		</recipes>
 		<comps>
 			<li Class="CompProperties_Power">

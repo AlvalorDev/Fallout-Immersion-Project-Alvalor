@@ -19,15 +19,19 @@
 			</li>
 			<li>
 				<filter><thingDefs><li>Steel</li></thingDefs></filter>
-				<count>150</count>
+				<count>100</count>
 			</li>
 			<li>
 				<filter><thingDefs><li>Plasteel</li></thingDefs></filter>
-				<count>80</count>
+				<count>100</count>
 			</li>
 			<li>
 				<filter><thingDefs><li>ComponentSpacer</li></thingDefs></filter>
-				<count>2</count>
+				<count>6</count>
+			</li>
+			<li>
+				<filter><thingDefs><li>Uranium</li></thingDefs></filter>
+				<count>50</count>
 			</li>
 			<li>
 				<filter><thingDefs><li>RobCo_PlatinumChip</li></thingDefs></filter>

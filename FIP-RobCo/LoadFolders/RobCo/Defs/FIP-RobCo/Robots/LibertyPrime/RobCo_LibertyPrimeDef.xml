@@ -50,7 +50,7 @@
 			</li>
 		</tools>
 	</ThingDef>
-	<RecipeDef Name="RobCo_LibertyPrimeBase_Recipe" ParentName="BaseMechanoidResurrectionRecipe" Abstract="True">
+	<RecipeDef Name="RobCo_LibertyPrimeBase_Recipe" ParentName="BaseMechanoidRecipe" Abstract="True">
 		<gestationCycles>25</gestationCycles>
 		<researchPrerequisites>
 			<li>RobCo_OS</li>
@@ -76,26 +76,18 @@
 			<li>
 				<filter>
 					<thingDefs>
-						<li>Uranium</li>
-					</thingDefs>
-				</filter>
-				<count>100</count>
-			</li>
-			<li>
-				<filter>
-					<thingDefs>
-						<li>NanostructuringChip</li>
-					</thingDefs>
-				</filter>
-				<count>2</count>
-			</li>
-			<li>
-				<filter>
-					<thingDefs>
 						<li>ComponentSpacer</li>
 					</thingDefs>
 				</filter>
 				<count>6</count>
+			</li>
+			<li>
+				<filter>
+					<thingDefs>
+						<li>Uranium</li>
+					</thingDefs>
+				</filter>
+				<count>50</count>
 			</li>
 			<li>
 				<filter>
@@ -165,6 +157,19 @@
 		<defName>RobCo_RestoreLibertyPrime</defName>
 		<label>restore Liberty Prime</label>
 		<description>Restore the unique Liberty Prime chassis recovered from the RobCo vault. The platinum chip is integrated into its command system and consumed permanently.</description>
+		<descriptionHyperlinks>
+			<ThingDef>RobCo_LibertyPrime</ThingDef>
+		</descriptionHyperlinks>
+		<products>
+			<RobCo_LibertyPrime>1</RobCo_LibertyPrime>
+		</products>
+	</RecipeDef>
+	<RecipeDef ParentName="RobCo_LibertyPrimeBase_Recipe">
+		<defName>RobCo_RepairLibertyPrime</defName>
+		<label>repair Liberty Prime</label>
+		<description>Repair a destroyed Liberty Prime. The platinum chip is integrated into its command system and consumed permanently.</description>
+		<mechResurrection>true</mechResurrection>
+		<displayPriority>601</displayPriority>
 		<descriptionHyperlinks>
 			<ThingDef>RobCo_LibertyPrime</ThingDef>
 		</descriptionHyperlinks>

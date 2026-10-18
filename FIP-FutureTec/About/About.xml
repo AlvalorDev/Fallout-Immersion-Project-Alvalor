@@ -6,6 +6,7 @@
   <description>Applies Fallout-flavored rethemes to Vanilla Quests Expanded content — recasting ancient labs as Vault-Tec blacksite FEV programs, cryptoforges as pre-War mobile base crawlers, deadlife silos as military continuity bunkers, and generators with appropriate pre-War branding.</description>
   <supportedVersions>
     <li>1.6</li>
+    <li>1.7</li>
   </supportedVersions>
   <loadAfter>
     <li>OskarPotocki.VanillaFactionsExpanded.Core</li>

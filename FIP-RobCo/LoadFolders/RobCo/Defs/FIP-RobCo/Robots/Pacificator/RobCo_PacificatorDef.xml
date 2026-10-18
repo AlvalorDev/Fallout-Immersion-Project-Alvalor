@@ -41,7 +41,7 @@
 		</tools>
 	</ThingDef>
 
-	<RecipeDef Name="RobCo_PacificatorBase_Recipe" ParentName="BaseMechanoidResurrectionRecipe" Abstract="True">
+	<RecipeDef Name="RobCo_PacificatorBase_Recipe" ParentName="BaseMechanoidRecipe" Abstract="True">
 		<gestationCycles>8</gestationCycles>
 		<ingredients>
 			<li>
@@ -58,7 +58,7 @@
 						<li>Steel</li>
 					</thingDefs>
 				</filter>
-				<count>200</count>
+				<count>600</count>
 			</li>
 			<li>
 				<filter>
@@ -66,7 +66,7 @@
 						<li>Plasteel</li>
 					</thingDefs>
 				</filter>
-				<count>120</count>
+				<count>450</count>
 			</li>
 			<li>
 				<filter>
@@ -74,7 +74,15 @@
 						<li>ComponentSpacer</li>
 					</thingDefs>
 				</filter>
-				<count>2</count>
+				<count>6</count>
+			</li>
+			<li>
+				<filter>
+					<thingDefs>
+						<li>Uranium</li>
+					</thingDefs>
+				</filter>
+				<count>50</count>
 			</li>
 			<li>
 				<filter>
@@ -127,6 +135,24 @@
 			<li>RobCo_OS</li>
 			<li>RobCo_Choice_Pacificator</li>
 		</researchPrerequisites>
+		<descriptionHyperlinks>
+			<ThingDef>RobCo_Pacificator</ThingDef>
+		</descriptionHyperlinks>
+		<products>
+			<RobCo_Pacificator>1</RobCo_Pacificator>
+		</products>
+	</RecipeDef>
+
+	<RecipeDef ParentName="RobCo_PacificatorBase_Recipe">
+		<defName>RobCo_RepairPacificator</defName>
+		<label>repair pacificator</label>
+		<description>Repair a destroyed Pacificator. The platinum chip is integrated into its command system and consumed permanently.</description>
+		<mechResurrection>true</mechResurrection>
+		<researchPrerequisites>
+			<li>RobCo_OS</li>
+			<li>RobCo_Choice_Pacificator</li>
+		</researchPrerequisites>
+		<displayPriority>351</displayPriority>
 		<descriptionHyperlinks>
 			<ThingDef>RobCo_Pacificator</ThingDef>
 		</descriptionHyperlinks>

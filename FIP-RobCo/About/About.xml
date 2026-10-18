@@ -6,6 +6,7 @@
   <description>Rethemes RimWorld's mechanoid roster as RobCo Industries robots — Assaultrons, Mr. Handy, Eyebots, Protectrons, Liberators, Liberty Prime, and more — complete with custom textures, voice lines, factions, research trees, implants, and Fallout-flavored starting scenarios.</description>
   <supportedVersions>
     <li>1.6</li>
+    <li>1.7</li>
   </supportedVersions>
   <modDependencies>
     <li>

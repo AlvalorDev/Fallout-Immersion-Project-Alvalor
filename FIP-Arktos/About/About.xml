@@ -6,6 +6,7 @@
   <description>Rebuilds the Fallout biome and world generation experience — renaming creatures, chems, terrain, and weather — while Odyssey-only worldgen hooks are loaded conditionally via a separate load folder.</description>
   <supportedVersions>
     <li>1.6</li>
+    <li>1.7</li>
   </supportedVersions>
   <modDependencies>
     <li>

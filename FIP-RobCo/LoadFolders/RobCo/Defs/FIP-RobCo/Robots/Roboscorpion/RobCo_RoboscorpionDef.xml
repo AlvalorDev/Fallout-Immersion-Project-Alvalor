@@ -131,10 +131,7 @@
 		</lifeStages>
 	</PawnKindDef>
 
-	<RecipeDef ParentName="BaseMechanoidResurrectionRecipe">
-		<defName>RobCo_RoboScorpionQueen_Recipe</defName>
-		<label>restore giant roboscorpion queen</label>
-		<description>Restore the unique giant Roboscorpion queen recovered from the Big MT vault. The platinum chip is integrated into its command system and consumed permanently.</description>
+	<RecipeDef Name="RobCo_RoboScorpionQueenBase_Recipe" ParentName="BaseMechanoidRecipe" Abstract="True">
 		<gestationCycles>12</gestationCycles>
 		<researchPrerequisites>
 			<li>RobCo_OS</li>
@@ -147,15 +144,19 @@
 			</li>
 			<li>
 				<filter><thingDefs><li>Steel</li></thingDefs></filter>
-				<count>400</count>
+				<count>600</count>
 			</li>
 			<li>
 				<filter><thingDefs><li>Plasteel</li></thingDefs></filter>
-				<count>250</count>
+				<count>450</count>
 			</li>
 			<li>
 				<filter><thingDefs><li>ComponentSpacer</li></thingDefs></filter>
-				<count>4</count>
+				<count>6</count>
+			</li>
+			<li>
+				<filter><thingDefs><li>Uranium</li></thingDefs></filter>
+				<count>50</count>
 			</li>
 			<li>
 				<filter><thingDefs><li>RobCo_PlatinumChip</li></thingDefs></filter>
@@ -168,6 +169,26 @@
 			</thingDefs>
 		</fixedIngredientFilter>
 		<displayPriority>500</displayPriority>
+	</RecipeDef>
+
+	<RecipeDef ParentName="RobCo_RoboScorpionQueenBase_Recipe">
+		<defName>RobCo_RoboScorpionQueen_Recipe</defName>
+		<label>restore giant roboscorpion queen</label>
+		<description>Restore the unique giant Roboscorpion queen recovered from the Big MT vault. The platinum chip is integrated into its command system and consumed permanently.</description>
+		<descriptionHyperlinks>
+			<ThingDef>RobCo_RoboScorpionQueen</ThingDef>
+		</descriptionHyperlinks>
+		<products>
+			<RobCo_RoboScorpionQueen>1</RobCo_RoboScorpionQueen>
+		</products>
+	</RecipeDef>
+
+	<RecipeDef ParentName="RobCo_RoboScorpionQueenBase_Recipe">
+		<defName>RobCo_RepairRoboScorpionQueen</defName>
+		<label>repair giant roboscorpion queen</label>
+		<description>Repair a destroyed giant Roboscorpion queen. The platinum chip is integrated into its command system and consumed permanently.</description>
+		<mechResurrection>true</mechResurrection>
+		<displayPriority>501</displayPriority>
 		<descriptionHyperlinks>
 			<ThingDef>RobCo_RoboScorpionQueen</ThingDef>
 		</descriptionHyperlinks>

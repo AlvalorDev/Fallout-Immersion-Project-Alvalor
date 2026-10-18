@@ -6,6 +6,7 @@
   <description>Development-only translation exporter for Fallout Immersion Project. Captures the final English text state of the currently loaded RimWorld mod list and builds a mod-only English baseline by comparing it with a Core and DLC snapshot.</description>
   <supportedVersions>
     <li>1.6</li>
+    <li>1.7</li>
   </supportedVersions>
   <loadAfter>
     <li>FIP.Arktos</li>

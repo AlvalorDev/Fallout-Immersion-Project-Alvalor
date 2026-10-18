@@ -6,4 +6,10 @@
     <li IfModActive="OskarPotocki.VanillaVehiclesExpandedTier3">LoadFolders/Vehicles_Tier3</li>
     <li IfModActive="OskarPotocki.VanillaVehiclesExpandedUpgrades">LoadFolders/Vehicles_Upgrades</li>
   </v1.6>
+  <v1.7>
+    <li>LoadFolders/Corvega</li>
+    <li IfModActive="OskarPotocki.VanillaVehiclesExpanded">LoadFolders/Vehicles</li>
+    <li IfModActive="OskarPotocki.VanillaVehiclesExpandedTier3">LoadFolders/Vehicles_Tier3</li>
+    <li IfModActive="OskarPotocki.VanillaVehiclesExpandedUpgrades">LoadFolders/Vehicles_Upgrades</li>
+  </v1.7>
 </loadFolders>

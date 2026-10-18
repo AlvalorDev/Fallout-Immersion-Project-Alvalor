@@ -6,6 +6,7 @@
   <description>Rebuilds Fallout-flavored Ideology content — ideopresets, precepts, rituals, history events, and gauranlen dryad renames. Odyssey integration is loaded conditionally via a separate load folder.</description>
   <supportedVersions>
     <li>1.6</li>
+    <li>1.7</li>
   </supportedVersions>
   <modDependencies>
     <li>

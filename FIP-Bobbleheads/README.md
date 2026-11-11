@@ -41,15 +41,15 @@ They use the same vanilla UseArtifact job and skill-use eligibility as a skill n
 Skill bobbleheads are repeatable on the same pawn. A completed use consumes one figurine. Disabled skills, non-humanlike/dead pawns and a skill already at level 20 reject use without consuming the item. SPECIAL bonuses remain once per attribute per pawn and are unchanged.
 ## Finding bobbleheads
 
-Without the rubble mod, bobbleheads can appear in exotic/artifact trader pools and standard quest reward generation. They cannot be crafted. With FIP - Prewar Relics active, they also become possible results of Search rubble for junk.
+Bobbleheads can appear in exotic trader stock and standard quest rewards through vanilla tags. They cannot be crafted. With FIP - Arktos active, they can also turn up in the stonecutter bill **Search rubble for junk**.
 
 Rubble uses one existing collectible prize slot. The 25 snow globes and 19 bobbleheads (seven SPECIAL, twelve skills) give family shares of 25/44 and 19/44. Each individual collectible initially has 1/44 of that slot. Bobbleheads remain uniformly selectable forever, with no repeat-find reduction. Found snow globes become unavailable for the rest of that game; once all are found, their part of the slot becomes an empty search. This never increases or decreases an individual bobblehead probability. Installing this mod does not increase the total collectible-slot weight.
 
-Museums is optional: its own ResourceBase patch marks these items displayable. No hard dependency on Museums, WestTek, Biotech, Harmony or the rubble module is required. Load after WestTek/Museums when present and before Prewar Relics. English definitions are the base content.
+Museums is optional. Its ResourceBase patch also marks the bobbleheads displayable through their common parent. Load after WestTek and Museums when present. Arktos loads after Bobbleheads to pick up its collectible definitions. English definitions are the base content.
 
 ## Build and verification
 
-Build with Source/Build-1.7.ps1. Project tool Tools/Deploy-CollectibleMods.ps1 installs both mods with backups and can run isolated BobbleMinimal, RubbleMinimal and FullMap profiles. These test profiles do not alter normal ModsConfig or user saves.
+Build with `Source/Build.ps1`. The output is a shared assembly in `Assemblies`. The opt-in `-fipBobbleheadAudit` startup audit checks the definitions. Arktos's `-quicktest -fipRubbleMapAudit` exercises the pawn use effects, loot, trader stock and standard reward generators in an isolated game profile.
 
 BobbleMinimal checks standalone SPECIAL/skill definitions and optional references. FullMap checks all seven actual use effects on a humanlike pawn, item consumption, duplicate rejection without consumption, direct duplicate-hediff merging, health-effect Scribe serialization, WestTek C-tier parity, and actual museum pedestal containers when Museums is installed. It also exercises all twelve skill-use effects at 1% and 99% XP progress, with all three passions and low/high skill levels, including repeated use and rejection at the cap. See Documentation/Validation.md for observed results.
 

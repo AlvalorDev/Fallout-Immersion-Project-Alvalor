@@ -19,6 +19,7 @@
   <loadAfter>
     <li>brrainz.harmony</li>
     <li>FIP.HHTools</li>
+    <li>FIP.Bobbleheads</li>
     <li>Ludeon.RimWorld.Odyssey</li>
     <li>Rick.FCP.Plants</li>
     <li>Rick.FCP.BallisticWeapons</li>

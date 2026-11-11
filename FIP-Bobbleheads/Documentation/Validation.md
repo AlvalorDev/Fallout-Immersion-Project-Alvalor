@@ -1,5 +1,14 @@
 # Validation - FIP Bobbleheads
 
+## RimWorld 1.7.5005 rev1082, 2026-11-11
+
+- Startup with Core and Bobbleheads passed with no logged errors.
+- The full mod profile loaded Museums and WestTek before Bobbleheads, and Arktos after Bobbleheads. The generated-map audit passed with no logged errors.
+- All 19 types appeared in samples from the vanilla exotic orbital trader and standard quest reward generators. All 19 also passed the rubble and museum pedestal checks.
+- The map audit passed all 216 skill uses and all seven permanent SPECIAL bonuses, including duplicate rejection and saving and loading the bonuses.
+
+## Earlier RimWorld 1.7.5000 run
+
 Tested on installed RimWorld 1.7.5000 rev1275, 2026-11-09.
 
 - Both assemblies built and all XML parsed.

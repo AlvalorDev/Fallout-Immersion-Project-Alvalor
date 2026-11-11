@@ -55,7 +55,8 @@ public static class BobbleheadAudit
             Check(pawn.health.hediffSet.hediffs.Count(h=>h.def==bonus)==1,"Direct AddHediff could stack duplicate bonus: "+attr);
             Check(!pawn.health.hediffSet.GetFirstHediffOfDef(bonus).ShouldRemove,"Permanent bonus expired");
         }
-        string folder=Path.Combine(LoadedModManager.RunningMods.First(m=>m.PackageId.Equals("fip.bobbleheads",StringComparison.OrdinalIgnoreCase)).RootDir,"Documentation");Directory.CreateDirectory(folder);
+        string folder=Path.Combine(GenFilePaths.SaveDataFolderPath,"FIP-Bobblehead-Audit");
+        Directory.CreateDirectory(folder);
         var snapshot=new BobbleheadSaveProbe{bonuses=pawn.health.hediffSet.hediffs.Where(h=>h.def.defName.StartsWith("FIP_BobbleheadBonus_")).ToList()};
         string save=Path.Combine(folder,"Permanent-Bonuses-Roundtrip.xml");
         try{
@@ -64,6 +65,55 @@ public static class BobbleheadAudit
             Check(restored.bonuses.Count==7 && restored.bonuses.All(h=>h is Hediff_SpecialBonus && !h.ShouldRemove && h.Severity==1f),"Permanent bonuses did not survive Scribe roundtrip");
         }finally{if(Scribe.mode!=LoadSaveMode.Inactive)Scribe.ForceStop();}
         Log.Message("[FIP Bobblehead Pawn Audit] PASS: all seven effects applied, items consumed, repeat use rejected without consumption, duplicate AddHediff cannot stack; permanent hediff Scribe roundtrip passed.");
+        CheckAvailability();
+    }
+
+    private static void CheckAvailability()
+    {
+        var stock = DefDatabase<TraderKindDef>.GetNamed("Orbital_Exotic").stockGenerators
+            .OfType<StockGenerator_Tag>().First(generator => generator.tradeTag == "ExoticMisc");
+        var rewards = DefDatabase<ThingSetMakerDef>.GetNamed("Reward_ItemsStandard").root;
+        var rewardParameters = new ThingSetMakerParams { totalMarketValueRange = new FloatRange(2000, 3000) };
+        var category = DefDatabase<ThingCategoryDef>.GetNamed("FIP_Bobbleheads");
+        var items = DefDatabase<ThingDef>.AllDefs.Where(def => def.thingCategories?.Contains(category) == true).ToArray();
+        Check(items.Length == 19 && items.All(def => stock.HandlesThingDef(def) &&
+            def.tradeability.TraderCanSell() && def.PlayerAcquirable),
+            "One or more bobbleheads are ineligible for exotic trader stock");
+
+        var stockFound = new HashSet<ThingDef>();
+        var rewardFound = new HashSet<ThingDef>();
+        Rand.PushState(72134);
+        try
+        {
+            for (int i = 0; i < 512; i++)
+            {
+                CountGenerated(stock.GenerateThings(RimWorld.Planet.PlanetTile.Invalid), category, stockFound);
+                CountGenerated(rewards.Generate(rewardParameters), category, rewardFound);
+            }
+        }
+        finally { Rand.PopState(); }
+
+        Check(IncludesBothFamilies(stockFound), "Exotic stock did not generate both bobblehead families (" + stockFound.Count + " distinct types)");
+        Check(IncludesBothFamilies(rewardFound), "Standard rewards did not generate both bobblehead families (" + rewardFound.Count + " distinct types)");
+        Log.Message("[FIP Bobblehead Availability Audit] PASS: all 19 types are eligible for exotic stock. Both families appeared in trader stock (" + stockFound.Count +
+            " distinct types) and standard quest rewards (" + rewardFound.Count + " distinct types).");
+    }
+
+    private static bool IncludesBothFamilies(HashSet<ThingDef> found) =>
+        found.Any(def => def.GetCompProperties<CompProperties_SpecialBobblehead>() != null) &&
+        found.Any(def => def.GetCompProperties<CompProperties_SkillBobblehead>() != null);
+
+    private static void CountGenerated(IEnumerable<Thing> generated, ThingCategoryDef category, HashSet<ThingDef> found)
+    {
+        foreach (var thing in generated)
+        {
+            if (thing.def.thingCategories?.Contains(category) == true)
+            {
+                Check(thing.stackCount == 1, "Generated a stacked bobblehead: " + thing.def);
+                found.Add(thing.def);
+            }
+            thing.Destroy(DestroyMode.Vanish);
+        }
     }
 }
 

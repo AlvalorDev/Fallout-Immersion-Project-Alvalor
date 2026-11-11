@@ -3,6 +3,7 @@
 !/.gitignore
 !/FIP-*/
 !/Translations/
+!/Anomaly-Entwuerfe/
 
 # Local prototypes and references.
 /FIP-Curses B Gone/

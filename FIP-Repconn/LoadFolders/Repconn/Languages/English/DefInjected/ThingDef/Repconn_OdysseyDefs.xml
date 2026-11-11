@@ -20,16 +20,16 @@ The Hellion was designed as an unfinished military prototype, requiring rare com
   <GravFieldExtender.description>A support assembly used to expand the Hellion's airframe. It increases the amount of deck plating the craft can carry and must be built near the Hellion engine.
 One Hellion can support up to six airframe extenders.</GravFieldExtender.description>
   <GravFieldExtender.label>airframe extender</GravFieldExtender.label>
-  <GravlitePanel.description>A lightweight pre-War airframe panel used to assemble and reinforce Hellion components. It is durable, heat-resistant, and ideal for advanced aerospace construction.
-Requires vacstone blocks, which can be obtained from orbital asteroids.</GravlitePanel.description>
-  <GravlitePanel.label>airframe panel</GravlitePanel.label>
+  <GravlitePanel.description>A lightweight, heat-resistant pre-War composite used to assemble and reinforce Hellion components. Saturnite is manufactured from Polymer and Moonstone blocks for advanced aerospace construction.
+Moonstone can be obtained from orbital asteroids.</GravlitePanel.description>
+  <GravlitePanel.label>Saturnite</GravlitePanel.label>
   <GravshipHull.description>An airtight armored hull section sized for the Hellion's frame. It seals the craft against vacuum exposure and locks directly into the underlying deck plating, so it can only be built as part of the Hellion.</GravshipHull.description>
   <GravshipHull.label>Hellion hull</GravshipHull.label>
   <GravshipShieldGenerator.description>A defensive projector that protects the Hellion by generating a short-lived repulsor screen against incoming rounds and mortar fire. Those inside the field can still shoot out.
 It must be charged before use. One Hellion can support two shield projectors.</GravshipShieldGenerator.description>
   <GravshipShieldGenerator.label>Hellion shield projector</GravshipShieldGenerator.label>
-  <LargeThruster.description>An advanced VTOL thruster with a heat-resistant vacstone liner. It greatly increases the Hellion's operational range. Thrusters require an unobstructed exhaust area free of large buildings and Hellion deck plating.
-Requires vacstone blocks, which can be obtained from orbital asteroids.
+  <LargeThruster.description>An advanced VTOL thruster with a heat-resistant Moonstone liner. It greatly increases the Hellion's operational range. Thrusters require an unobstructed exhaust area free of large buildings and Hellion deck plating.
+Requires Moonstone blocks, which can be obtained from orbital asteroids.
 One Hellion can support up to six heavy VTOL thrusters.</LargeThruster.description>
   <LargeThruster.label>heavy VTOL thruster</LargeThruster.label>
   <PilotConsole.description>A hardened flight console used to launch and pilot the Hellion. It draws power directly from the Hellion engine.</PilotConsole.description>
@@ -37,7 +37,7 @@ One Hellion can support up to six heavy VTOL thrusters.</LargeThruster.descripti
   <PilotSubpersonaCore.description>A low-grade navigation core tuned for Hellion flight. It reduces the chance of an accident when flying the Hellion, though it cannot fully compensate for pilot error.
 One Hellion can support up to two navigation cores.</PilotSubpersonaCore.description>
   <PilotSubpersonaCore.label>navigation core</PilotSubpersonaCore.label>
-  <ShipChunk_Mech.description>A chunk of robot craft made of steel and salvaged airframe panels. It looks like it was torn free during re-entry or blasted off by heavy weapons.
+  <ShipChunk_Mech.description>A chunk of robot craft made of steel and salvaged Saturnite. It looks like it was torn free during re-entry or blasted off by heavy weapons.
 Deconstruct it to obtain valuable resources.</ShipChunk_Mech.description>
   <SignalJammer.description>An electronic countermeasures suite that masks the Hellion's signature and helps it approach heavily defended landing sites.</SignalJammer.description>
   <SignalJammer.label>signal jammer</SignalJammer.label>

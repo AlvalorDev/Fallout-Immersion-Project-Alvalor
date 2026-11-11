@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <VGE_InfestedAsteroid.description>A vacstone asteroid that has been infested by insectoids. Inside, the creatures have collected debris and salvage from orbital wrecks. The infestation is strong, and any attempt to clear the asteroid will mean heavy resistance.\n\nThis location can be reached using transport pods, shuttles, or a Hellion.</VGE_InfestedAsteroid.description>
+  <VGE_InfestedAsteroid.description>A Moonstone asteroid that has been infested by insectoids. Inside, the creatures have collected debris and salvage from orbital wrecks. The infestation is strong, and any attempt to clear the asteroid will mean heavy resistance.\n\nThis location can be reached using transport pods, shuttles, or a Hellion.</VGE_InfestedAsteroid.description>
   <VGE_ActiveWarplatform.description>An ancient, autonomous orbital platform currently bombarding your Hellion. The platform is controlled by a hostile warcomputer that must be neutralized to stop the bombardment.\n\nThis location can be reached using transport pods, shuttles, or a Hellion.</VGE_ActiveWarplatform.description>
   <VGE_GravshipHusk.label>Hellion husk</VGE_GravshipHusk.label>
   <VGE_GravshipHusk.description>A derelict Hellion husk, severely ravaged by countless years adrift in space. Its skeletal frame is all that remains, but its tough structure still holds fragments of twisted metals and components that can be salvaged.\n\nThis location can be reached using transport pods, shuttles, or a Hellion.</VGE_GravshipHusk.description>

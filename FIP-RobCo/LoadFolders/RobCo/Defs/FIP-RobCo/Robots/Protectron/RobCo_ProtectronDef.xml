@@ -4,6 +4,7 @@
 	<ThingDef Name="RobCo_ProtectronBase" ParentName="BaseMechanoid" Abstract="True">
 		<statBases>
 			<MarketValue>800</MarketValue>
+			<Mass>60</Mass>
 			<MoveSpeed>2.0</MoveSpeed>
 			<ArmorRating_Blunt>0.20</ArmorRating_Blunt>
 			<ArmorRating_Sharp>0.40</ArmorRating_Sharp>

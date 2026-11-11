@@ -92,13 +92,13 @@
   </ThingDef>
 
   <!-- Placeholder texture variants. Gameplay data is inherited from the original wolpertinger. -->
-  <ThingDef ParentName="BigMT_WolpertingerBase"><defName>BigMT_Wolpertinger02</defName><label>wolpertinger 02 (placeholder)</label></ThingDef>
-  <ThingDef ParentName="BigMT_WolpertingerBase"><defName>BigMT_Wolpertinger03</defName><label>wolpertinger 03 (placeholder)</label></ThingDef>
-  <ThingDef ParentName="BigMT_WolpertingerBase"><defName>BigMT_Wolpertinger04</defName><label>wolpertinger 04 (placeholder)</label></ThingDef>
-  <ThingDef ParentName="BigMT_WolpertingerBase"><defName>BigMT_Wolpertinger05</defName><label>wolpertinger 05 (placeholder)</label></ThingDef>
-  <ThingDef ParentName="BigMT_WolpertingerBase"><defName>BigMT_Wolpertinger06</defName><label>wolpertinger 06 (placeholder)</label></ThingDef>
-  <ThingDef ParentName="BigMT_WolpertingerBase"><defName>BigMT_Wolpertinger07</defName><label>wolpertinger 07 (placeholder)</label></ThingDef>
-  <ThingDef ParentName="BigMT_WolpertingerBase"><defName>BigMT_Wolpertinger08</defName><label>wolpertinger 08 (placeholder)</label></ThingDef>
+  <ThingDef ParentName="BigMT_WolpertingerBase"><defName>BigMT_WolpertingerVariantB</defName><label>wolpertinger 02 (placeholder)</label></ThingDef>
+  <ThingDef ParentName="BigMT_WolpertingerBase"><defName>BigMT_WolpertingerVariantC</defName><label>wolpertinger 03 (placeholder)</label></ThingDef>
+  <ThingDef ParentName="BigMT_WolpertingerBase"><defName>BigMT_WolpertingerVariantD</defName><label>wolpertinger 04 (placeholder)</label></ThingDef>
+  <ThingDef ParentName="BigMT_WolpertingerBase"><defName>BigMT_WolpertingerVariantE</defName><label>wolpertinger 05 (placeholder)</label></ThingDef>
+  <ThingDef ParentName="BigMT_WolpertingerBase"><defName>BigMT_WolpertingerVariantF</defName><label>wolpertinger 06 (placeholder)</label></ThingDef>
+  <ThingDef ParentName="BigMT_WolpertingerBase"><defName>BigMT_WolpertingerVariantG</defName><label>wolpertinger 07 (placeholder)</label></ThingDef>
+  <ThingDef ParentName="BigMT_WolpertingerBase"><defName>BigMT_WolpertingerVariantH</defName><label>wolpertinger 08 (placeholder)</label></ThingDef>
 
   <PawnKindDef Name="BigMT_WolpertingerKindBase">
     <defName>BigMT_Wolpertinger</defName>
@@ -132,39 +132,39 @@
   </PawnKindDef>
 
   <PawnKindDef ParentName="BigMT_WolpertingerKindBase">
-    <defName>BigMT_Wolpertinger02</defName><label>wolpertinger 02 (placeholder)</label><race>BigMT_Wolpertinger02</race>
+    <defName>BigMT_WolpertingerVariantB</defName><label>wolpertinger 02 (placeholder)</label><race>BigMT_WolpertingerVariantB</race>
     <flyingAnimationFramePathPrefix>Things/Pawn/Cryptids/Wolpertinger/02/BigMT_Wolpertinger02_Flying_</flyingAnimationFramePathPrefix>
-    <lifeStages><li><bodyGraphicData><texPath>Things/Pawn/Cryptids/Wolpertinger/02/BigMT_Wolpertinger02</texPath><graphicClass>Graphic_Multi</graphicClass><drawSize>1.65</drawSize></bodyGraphicData><dessicatedBodyGraphicData><texPath>Things/Pawn/Animal/Hare/Dessicated_Hare</texPath><drawSize>1.65</drawSize></dessicatedBodyGraphicData></li></lifeStages>
+    <lifeStages Inherit="False"><li><bodyGraphicData><texPath>Things/Pawn/Cryptids/Wolpertinger/02/BigMT_Wolpertinger02</texPath><graphicClass>Graphic_Multi</graphicClass><drawSize>1.65</drawSize></bodyGraphicData><dessicatedBodyGraphicData><texPath>Things/Pawn/Animal/Hare/Dessicated_Hare</texPath><drawSize>1.65</drawSize></dessicatedBodyGraphicData></li></lifeStages>
   </PawnKindDef>
   <PawnKindDef ParentName="BigMT_WolpertingerKindBase">
-    <defName>BigMT_Wolpertinger03</defName><label>wolpertinger 03 (placeholder)</label><race>BigMT_Wolpertinger03</race>
+    <defName>BigMT_WolpertingerVariantC</defName><label>wolpertinger 03 (placeholder)</label><race>BigMT_WolpertingerVariantC</race>
     <flyingAnimationFramePathPrefix>Things/Pawn/Cryptids/Wolpertinger/03/BigMT_Wolpertinger03_Flying_</flyingAnimationFramePathPrefix>
-    <lifeStages><li><bodyGraphicData><texPath>Things/Pawn/Cryptids/Wolpertinger/03/BigMT_Wolpertinger03</texPath><graphicClass>Graphic_Multi</graphicClass><drawSize>1.65</drawSize></bodyGraphicData><dessicatedBodyGraphicData><texPath>Things/Pawn/Animal/Hare/Dessicated_Hare</texPath><drawSize>1.65</drawSize></dessicatedBodyGraphicData></li></lifeStages>
+    <lifeStages Inherit="False"><li><bodyGraphicData><texPath>Things/Pawn/Cryptids/Wolpertinger/03/BigMT_Wolpertinger03</texPath><graphicClass>Graphic_Multi</graphicClass><drawSize>1.65</drawSize></bodyGraphicData><dessicatedBodyGraphicData><texPath>Things/Pawn/Animal/Hare/Dessicated_Hare</texPath><drawSize>1.65</drawSize></dessicatedBodyGraphicData></li></lifeStages>
   </PawnKindDef>
   <PawnKindDef ParentName="BigMT_WolpertingerKindBase">
-    <defName>BigMT_Wolpertinger04</defName><label>wolpertinger 04 (placeholder)</label><race>BigMT_Wolpertinger04</race>
+    <defName>BigMT_WolpertingerVariantD</defName><label>wolpertinger 04 (placeholder)</label><race>BigMT_WolpertingerVariantD</race>
     <flyingAnimationFramePathPrefix>Things/Pawn/Cryptids/Wolpertinger/04/BigMT_Wolpertinger04_Flying_</flyingAnimationFramePathPrefix>
-    <lifeStages><li><bodyGraphicData><texPath>Things/Pawn/Cryptids/Wolpertinger/04/BigMT_Wolpertinger04</texPath><graphicClass>Graphic_Multi</graphicClass><drawSize>1.65</drawSize></bodyGraphicData><dessicatedBodyGraphicData><texPath>Things/Pawn/Animal/Hare/Dessicated_Hare</texPath><drawSize>1.65</drawSize></dessicatedBodyGraphicData></li></lifeStages>
+    <lifeStages Inherit="False"><li><bodyGraphicData><texPath>Things/Pawn/Cryptids/Wolpertinger/04/BigMT_Wolpertinger04</texPath><graphicClass>Graphic_Multi</graphicClass><drawSize>1.65</drawSize></bodyGraphicData><dessicatedBodyGraphicData><texPath>Things/Pawn/Animal/Hare/Dessicated_Hare</texPath><drawSize>1.65</drawSize></dessicatedBodyGraphicData></li></lifeStages>
   </PawnKindDef>
   <PawnKindDef ParentName="BigMT_WolpertingerKindBase">
-    <defName>BigMT_Wolpertinger05</defName><label>wolpertinger 05 (placeholder)</label><race>BigMT_Wolpertinger05</race>
+    <defName>BigMT_WolpertingerVariantE</defName><label>wolpertinger 05 (placeholder)</label><race>BigMT_WolpertingerVariantE</race>
     <flyingAnimationFramePathPrefix>Things/Pawn/Cryptids/Wolpertinger/05/BigMT_Wolpertinger05_Flying_</flyingAnimationFramePathPrefix>
-    <lifeStages><li><bodyGraphicData><texPath>Things/Pawn/Cryptids/Wolpertinger/05/BigMT_Wolpertinger05</texPath><graphicClass>Graphic_Multi</graphicClass><drawSize>1.65</drawSize></bodyGraphicData><dessicatedBodyGraphicData><texPath>Things/Pawn/Animal/Hare/Dessicated_Hare</texPath><drawSize>1.65</drawSize></dessicatedBodyGraphicData></li></lifeStages>
+    <lifeStages Inherit="False"><li><bodyGraphicData><texPath>Things/Pawn/Cryptids/Wolpertinger/05/BigMT_Wolpertinger05</texPath><graphicClass>Graphic_Multi</graphicClass><drawSize>1.65</drawSize></bodyGraphicData><dessicatedBodyGraphicData><texPath>Things/Pawn/Animal/Hare/Dessicated_Hare</texPath><drawSize>1.65</drawSize></dessicatedBodyGraphicData></li></lifeStages>
   </PawnKindDef>
   <PawnKindDef ParentName="BigMT_WolpertingerKindBase">
-    <defName>BigMT_Wolpertinger06</defName><label>wolpertinger 06 (placeholder)</label><race>BigMT_Wolpertinger06</race>
+    <defName>BigMT_WolpertingerVariantF</defName><label>wolpertinger 06 (placeholder)</label><race>BigMT_WolpertingerVariantF</race>
     <flyingAnimationFramePathPrefix>Things/Pawn/Cryptids/Wolpertinger/06/BigMT_Wolpertinger06_Flying_</flyingAnimationFramePathPrefix>
-    <lifeStages><li><bodyGraphicData><texPath>Things/Pawn/Cryptids/Wolpertinger/06/BigMT_Wolpertinger06</texPath><graphicClass>Graphic_Multi</graphicClass><drawSize>1.65</drawSize></bodyGraphicData><dessicatedBodyGraphicData><texPath>Things/Pawn/Animal/Hare/Dessicated_Hare</texPath><drawSize>1.65</drawSize></dessicatedBodyGraphicData></li></lifeStages>
+    <lifeStages Inherit="False"><li><bodyGraphicData><texPath>Things/Pawn/Cryptids/Wolpertinger/06/BigMT_Wolpertinger06</texPath><graphicClass>Graphic_Multi</graphicClass><drawSize>1.65</drawSize></bodyGraphicData><dessicatedBodyGraphicData><texPath>Things/Pawn/Animal/Hare/Dessicated_Hare</texPath><drawSize>1.65</drawSize></dessicatedBodyGraphicData></li></lifeStages>
   </PawnKindDef>
   <PawnKindDef ParentName="BigMT_WolpertingerKindBase">
-    <defName>BigMT_Wolpertinger07</defName><label>wolpertinger 07 (placeholder)</label><race>BigMT_Wolpertinger07</race>
+    <defName>BigMT_WolpertingerVariantG</defName><label>wolpertinger 07 (placeholder)</label><race>BigMT_WolpertingerVariantG</race>
     <flyingAnimationFramePathPrefix>Things/Pawn/Cryptids/Wolpertinger/07/BigMT_Wolpertinger07_Flying_</flyingAnimationFramePathPrefix>
-    <lifeStages><li><bodyGraphicData><texPath>Things/Pawn/Cryptids/Wolpertinger/07/BigMT_Wolpertinger07</texPath><graphicClass>Graphic_Multi</graphicClass><drawSize>1.65</drawSize></bodyGraphicData><dessicatedBodyGraphicData><texPath>Things/Pawn/Animal/Hare/Dessicated_Hare</texPath><drawSize>1.65</drawSize></dessicatedBodyGraphicData></li></lifeStages>
+    <lifeStages Inherit="False"><li><bodyGraphicData><texPath>Things/Pawn/Cryptids/Wolpertinger/07/BigMT_Wolpertinger07</texPath><graphicClass>Graphic_Multi</graphicClass><drawSize>1.65</drawSize></bodyGraphicData><dessicatedBodyGraphicData><texPath>Things/Pawn/Animal/Hare/Dessicated_Hare</texPath><drawSize>1.65</drawSize></dessicatedBodyGraphicData></li></lifeStages>
   </PawnKindDef>
   <PawnKindDef ParentName="BigMT_WolpertingerKindBase">
-    <defName>BigMT_Wolpertinger08</defName><label>wolpertinger 08 (placeholder)</label><race>BigMT_Wolpertinger08</race>
+    <defName>BigMT_WolpertingerVariantH</defName><label>wolpertinger 08 (placeholder)</label><race>BigMT_WolpertingerVariantH</race>
     <flyingAnimationFramePathPrefix>Things/Pawn/Cryptids/Wolpertinger/08/BigMT_Wolpertinger08_Flying_</flyingAnimationFramePathPrefix>
-    <lifeStages><li><bodyGraphicData><texPath>Things/Pawn/Cryptids/Wolpertinger/08/BigMT_Wolpertinger08</texPath><graphicClass>Graphic_Multi</graphicClass><drawSize>1.65</drawSize></bodyGraphicData><dessicatedBodyGraphicData><texPath>Things/Pawn/Animal/Hare/Dessicated_Hare</texPath><drawSize>1.65</drawSize></dessicatedBodyGraphicData></li></lifeStages>
+    <lifeStages Inherit="False"><li><bodyGraphicData><texPath>Things/Pawn/Cryptids/Wolpertinger/08/BigMT_Wolpertinger08</texPath><graphicClass>Graphic_Multi</graphicClass><drawSize>1.65</drawSize></bodyGraphicData><dessicatedBodyGraphicData><texPath>Things/Pawn/Animal/Hare/Dessicated_Hare</texPath><drawSize>1.65</drawSize></dessicatedBodyGraphicData></li></lifeStages>
   </PawnKindDef>
 
   <PawnGroupKindDef>
@@ -180,13 +180,13 @@
     <uiIconPath>UI/CodexEntries/Noctol</uiIconPath>
     <linkedThings>
       <li>BigMT_Wolpertinger</li>
-      <li>BigMT_Wolpertinger02</li>
-      <li>BigMT_Wolpertinger03</li>
-      <li>BigMT_Wolpertinger04</li>
-      <li>BigMT_Wolpertinger05</li>
-      <li>BigMT_Wolpertinger06</li>
-      <li>BigMT_Wolpertinger07</li>
-      <li>BigMT_Wolpertinger08</li>
+      <li>BigMT_WolpertingerVariantB</li>
+      <li>BigMT_WolpertingerVariantC</li>
+      <li>BigMT_WolpertingerVariantD</li>
+      <li>BigMT_WolpertingerVariantE</li>
+      <li>BigMT_WolpertingerVariantF</li>
+      <li>BigMT_WolpertingerVariantG</li>
+      <li>BigMT_WolpertingerVariantH</li>
     </linkedThings>
     <orderInCategory>615</orderInCategory>
   </EntityCodexEntryDef>

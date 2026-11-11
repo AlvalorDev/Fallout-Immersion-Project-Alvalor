@@ -3,6 +3,7 @@
 	<ThingDef Name="RobCo_Gen1SynthBase" ParentName="BaseMechanoid" Abstract="True">
 		<statBases>
 			<MarketValue>1200</MarketValue>
+			<Mass>60</Mass>
 			<MoveSpeed>4.2</MoveSpeed>
 			<ArmorRating_Blunt>0.10</ArmorRating_Blunt>
 			<ArmorRating_Sharp>0.20</ArmorRating_Sharp>

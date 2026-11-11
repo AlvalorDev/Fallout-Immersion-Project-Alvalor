@@ -28,6 +28,7 @@
     <li IfModActive="Rick.FCP.PRC">LoadFolders/FCP_PRC</li>
     <li IfModActiveAll="Rick.FCP.Ghouls,Rick.FCP.PRC">LoadFolders/FCP_PRC_Ghouls</li>
     <li IfModActive="Rick.FCP.Raiders">LoadFolders/FCP_Raiders</li>
+    <li IfModActive="Rick.FCP.Slavers">LoadFolders/FCP_Slavers</li>
     <li IfModActiveAll="Rick.FCP.Ghouls,Rick.FCP.Raiders">LoadFolders/FCP_Raiders_Ghouls</li>
     <li IfModActive="Rick.FCP.UnarmedWeapons">LoadFolders/FCP_UnarmedWeapons</li>
     <li IfModActive="Rick.FCP.UnitedStates">LoadFolders/FCP_UnitedStates</li>
@@ -44,6 +45,9 @@
     <li IfModActive="vanillaquestsexpanded.deadlife">LoadFolders/Deadlife_Equipment</li>
     <li IfModActive="vanillaquestsexpanded.generator">LoadFolders/Generator_Equipment</li>
     <li IfModActiveAll="Ludeon.RimWorld.Odyssey,Rick.FCP.Enclave">LoadFolders/Odyssey_FCP_Enclave</li>
+    <li IfModActive="Rick.FCP.COA">LoadFolders/FCP_ChildrenOfAtom</li>
+    <li IfModActive="Rick.FCP.Followers">LoadFolders/FCP_Followers</li>
+    <li IfModActive="Rick.FCP.MarkedMen">LoadFolders/FCP_MarkedMen</li>
   </v1.6>
   <v1.7>
     <li>LoadFolders/HHTools</li>
@@ -73,6 +77,7 @@
     <li IfModActive="Rick.FCP.PRC">LoadFolders/FCP_PRC</li>
     <li IfModActiveAll="Rick.FCP.Ghouls,Rick.FCP.PRC">LoadFolders/FCP_PRC_Ghouls</li>
     <li IfModActive="Rick.FCP.Raiders">LoadFolders/FCP_Raiders</li>
+    <li IfModActive="Rick.FCP.Slavers">LoadFolders/FCP_Slavers</li>
     <li IfModActiveAll="Rick.FCP.Ghouls,Rick.FCP.Raiders">LoadFolders/FCP_Raiders_Ghouls</li>
     <li IfModActive="Rick.FCP.UnarmedWeapons">LoadFolders/FCP_UnarmedWeapons</li>
     <li IfModActive="Rick.FCP.UnitedStates">LoadFolders/FCP_UnitedStates</li>
@@ -89,5 +94,8 @@
     <li IfModActive="vanillaquestsexpanded.deadlife">LoadFolders/Deadlife_Equipment</li>
     <li IfModActive="vanillaquestsexpanded.generator">LoadFolders/Generator_Equipment</li>
     <li IfModActiveAll="Ludeon.RimWorld.Odyssey,Rick.FCP.Enclave">LoadFolders/Odyssey_FCP_Enclave</li>
+    <li IfModActive="Rick.FCP.COA">LoadFolders/FCP_ChildrenOfAtom</li>
+    <li IfModActive="Rick.FCP.Followers">LoadFolders/FCP_Followers</li>
+    <li IfModActive="Rick.FCP.MarkedMen">LoadFolders/FCP_MarkedMen</li>
   </v1.7>
 </loadFolders>

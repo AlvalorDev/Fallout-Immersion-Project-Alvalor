@@ -27,7 +27,10 @@
   <FactionDef ParentName="HHTools_Factionbase" Name="HHTools_Greenway_IdeoBase" Abstract="True">
     <defName>HHTools_Greenway_IdeoBase</defName>
     <classicIdeo>false</classicIdeo>
-    <allowedMemes>
+    <!-- Greenway supplies the curated Fallout meme pool. Without Greenway this
+         entire field must be absent (not an empty whitelist), so RimWorld can
+         generate a normal Vanilla Ideology for the standalone dummy factions. -->
+    <allowedMemes MayRequire="FIP.Greenway">
       <li MayRequire="FIP.Greenway">Greenway_Government_Democratic</li>
       <li MayRequire="FIP.Greenway">Greenway_Government_Despotic</li>
       <li MayRequire="FIP.Greenway">Greenway_Government_Raider</li>
@@ -78,7 +81,7 @@
         <system>Civilized</system>
       </li>
     </modExtensions>
-    <requiredMemes>
+    <requiredMemes MayRequire="FIP.Greenway">
       <li MayRequire="FIP.Greenway">Greenway_Government_Democratic</li>
     </requiredMemes>
     <pawnSingular>settler</pawnSingular>
@@ -86,7 +89,7 @@
     <categoryTag>Outlander</categoryTag>
     <leaderTitle>overseer</leaderTitle>
     <factionIconPath>FIP-H&amp;HTools/HHTools_Democracy</factionIconPath>
-    <structureMemeWeights>
+    <structureMemeWeights MayRequire="FIP.Greenway">
       <Greenway_Religion_ChildrenOfAtom MayRequire="FIP.Greenway">1</Greenway_Religion_ChildrenOfAtom>
       <Greenway_Religion_ChildrenOfTheCathedral MayRequire="FIP.Greenway">1</Greenway_Religion_ChildrenOfTheCathedral>
       <Greenway_Religion_Hubology MayRequire="FIP.Greenway">2</Greenway_Religion_Hubology>
@@ -210,7 +213,7 @@
         <representativePawnKind>HHTools_Settlement_Leader</representativePawnKind>
       </li>
     </modExtensions>
-    <requiredMemes Inherit="False">
+    <requiredMemes Inherit="False" MayRequire="FIP.Greenway">
       <li MayRequire="FIP.Greenway">Greenway_Government_Despotic</li>
     </requiredMemes>
     <factionNameMaker>HHTools_FactionNameMaker_Despotic</factionNameMaker>
@@ -223,7 +226,7 @@
     <configurationListOrderPriority>7</configurationListOrderPriority>
     <listOrderPriority>7</listOrderPriority>
     <factionIconPath>FIP-H&amp;HTools/HHTools_Despotic</factionIconPath>
-    <structureMemeWeights>
+    <structureMemeWeights MayRequire="FIP.Greenway">
       <Greenway_Religion_ChildrenOfAtom MayRequire="FIP.Greenway">4</Greenway_Religion_ChildrenOfAtom>
       <Greenway_Religion_ChildrenOfTheCathedral MayRequire="FIP.Greenway">3</Greenway_Religion_ChildrenOfTheCathedral>
       <Greenway_Religion_Hubology MayRequire="FIP.Greenway">3</Greenway_Religion_Hubology>
@@ -251,10 +254,10 @@
     <factionIconPath>FIP-H&amp;HTools/HHTools_Raider</factionIconPath>
     <factionNameMaker>HHTools_FactionNameMaker_Raider</factionNameMaker>
     <permanentEnemy>true</permanentEnemy>
-    <requiredMemes Inherit="False">
+    <requiredMemes Inherit="False" MayRequire="FIP.Greenway">
       <li MayRequire="FIP.Greenway">Greenway_Government_Raider</li>
     </requiredMemes>
-    <structureMemeWeights>
+    <structureMemeWeights MayRequire="FIP.Greenway">
       <Greenway_Religion_ChildrenOfAtom MayRequire="FIP.Greenway">4</Greenway_Religion_ChildrenOfAtom>
       <Greenway_Religion_ChildrenOfTheCathedral MayRequire="FIP.Greenway">1</Greenway_Religion_ChildrenOfTheCathedral>
       <Greenway_Religion_ChildrenOfKrvibi MayRequire="FIP.Greenway">1</Greenway_Religion_ChildrenOfKrvibi>
@@ -353,7 +356,7 @@
         <representativePawnKind>HHTools_TribalChiefRanged</representativePawnKind>
       </li>
     </modExtensions>
-    <requiredMemes>
+    <requiredMemes MayRequire="FIP.Greenway">
       <li MayRequire="FIP.Greenway">Greenway_Government_Tribal</li>
     </requiredMemes>
     <pawnSingular>tribal</pawnSingular>
@@ -365,7 +368,7 @@
     <configurationListOrderPriority>9</configurationListOrderPriority>
     <listOrderPriority>9</listOrderPriority>
     <factionNameMaker>HHTools_FactionNameMaker_Tribal</factionNameMaker>
-    <structureMemeWeights>
+    <structureMemeWeights MayRequire="FIP.Greenway">
       <Greenway_Religion_ChildrenOfAtom MayRequire="FIP.Greenway">1</Greenway_Religion_ChildrenOfAtom>
       <Greenway_Religion_ChildrenOfKrvibi MayRequire="FIP.Greenway">2</Greenway_Religion_ChildrenOfKrvibi>
       <Greenway_Religion_Syncretic MayRequire="FIP.Greenway">5</Greenway_Religion_Syncretic>

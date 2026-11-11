@@ -9,13 +9,13 @@
         <commonality>100</commonality>
         <options>
           <BigMT_Wolpertinger>0.125</BigMT_Wolpertinger>
-          <BigMT_Wolpertinger02>0.125</BigMT_Wolpertinger02>
-          <BigMT_Wolpertinger03>0.125</BigMT_Wolpertinger03>
-          <BigMT_Wolpertinger04>0.125</BigMT_Wolpertinger04>
-          <BigMT_Wolpertinger05>0.125</BigMT_Wolpertinger05>
-          <BigMT_Wolpertinger06>0.125</BigMT_Wolpertinger06>
-          <BigMT_Wolpertinger07>0.125</BigMT_Wolpertinger07>
-          <BigMT_Wolpertinger08>0.125</BigMT_Wolpertinger08>
+          <BigMT_WolpertingerVariantB>0.125</BigMT_WolpertingerVariantB>
+          <BigMT_WolpertingerVariantC>0.125</BigMT_WolpertingerVariantC>
+          <BigMT_WolpertingerVariantD>0.125</BigMT_WolpertingerVariantD>
+          <BigMT_WolpertingerVariantE>0.125</BigMT_WolpertingerVariantE>
+          <BigMT_WolpertingerVariantF>0.125</BigMT_WolpertingerVariantF>
+          <BigMT_WolpertingerVariantG>0.125</BigMT_WolpertingerVariantG>
+          <BigMT_WolpertingerVariantH>0.125</BigMT_WolpertingerVariantH>
           <Hare>4</Hare>
         </options>
       </li>

@@ -6,11 +6,14 @@
         <defName>HHTools_Culture_American</defName>
         <label>american</label>
         <description>Culture originating from the pre-War United States.</description>
-        <ideoNameMaker MayRequire="FIP.Greenway">NamerIdeoGlobal</ideoNameMaker>
-        <deityNameMaker MayRequire="FIP.Greenway">NamerDeityAstropolitan</deityNameMaker>
-        <deityTypeMaker MayRequire="FIP.Greenway">DeityTypeMakerAstropolitan</deityTypeMaker>
-        <leaderTitleMaker MayRequire="FIP.Greenway">LeaderTitleMaker_Astropolitan</leaderTitleMaker>
-        <festivalNameMaker MayRequire="FIP.Greenway">NamerFestivalGlobal</festivalNameMaker>
+        <!-- These are Vanilla Ideology RulePackDefs, not Greenway defs. Keeping
+             them whenever Ideology is active makes the culture usable by the
+             standalone fallback ideologies. -->
+        <ideoNameMaker MayRequire="Ludeon.RimWorld.Ideology">NamerIdeoGlobal</ideoNameMaker>
+        <deityNameMaker MayRequire="Ludeon.RimWorld.Ideology">NamerDeityAstropolitan</deityNameMaker>
+        <deityTypeMaker MayRequire="Ludeon.RimWorld.Ideology">DeityTypeMakerAstropolitan</deityTypeMaker>
+        <leaderTitleMaker MayRequire="Ludeon.RimWorld.Ideology">LeaderTitleMaker_Astropolitan</leaderTitleMaker>
+        <festivalNameMaker MayRequire="Ludeon.RimWorld.Ideology">NamerFestivalGlobal</festivalNameMaker>
         <pawnNameMaker>HHTools_PawnNameMaker_American_Male</pawnNameMaker>
         <pawnNameMakerFemale>HHTools_PawnNameMaker_American_Female</pawnNameMakerFemale>
         <allowedPlaceTags>

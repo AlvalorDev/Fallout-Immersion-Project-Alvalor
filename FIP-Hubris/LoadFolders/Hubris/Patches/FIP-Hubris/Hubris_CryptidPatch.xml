@@ -23,13 +23,13 @@
   <Operation Class="PatchOperationReplace">
     <xpath>/Defs/ThingDef[defName="Plant_TreeAnima"]/plant/snowOverlayGraphicPath</xpath>
     <value>
-      <snowOverlayGraphicPath>FIP-Hubris/Totem/Hubris_MothmanTree</snowOverlayGraphicPath>
+      <snowOverlayGraphicPath>FIP-Hubris/Totem/Hubris_EmptySnowOverlay</snowOverlayGraphicPath>
     </value>
   </Operation>
   <Operation Class="PatchOperationReplace">
     <xpath>/Defs/ThingDef[defName="Plant_TreeAnima"]/plant/immatureSnowOverlayGraphicPath</xpath>
     <value>
-      <immatureSnowOverlayGraphicPath>FIP-Hubris/Totem/Hubris_MothmanTree</immatureSnowOverlayGraphicPath>
+      <immatureSnowOverlayGraphicPath>FIP-Hubris/Totem/Hubris_EmptySnowOverlay</immatureSnowOverlayGraphicPath>
     </value>
   </Operation>
   <!--Mothman Eggs-->

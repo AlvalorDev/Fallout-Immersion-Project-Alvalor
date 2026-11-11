@@ -22,8 +22,8 @@
   <VGE_MaintenanceHub.description>A centralized RobCo diagnostic and service system that automates routine upkeep throughout the Hellion, reducing maintenance decay while powered.</VGE_MaintenanceHub.description>
   <VGE_Gravlift.label>Hellion launch cradle</VGE_Gravlift.label>
   <VGE_Gravlift.description>A massive launch-and-stabilization platform integrated into a Hellion airframe. Its thrust system enables vertical takeoff and orbital insertion while reducing damage during emergency landings.</VGE_Gravlift.description>
-  <VGE_Compressed_Plasteel.label>compressed Saturnite</VGE_Compressed_Plasteel.label>
-  <VGE_Compressed_Plasteel.description>An ultra-dense Saturnite-bearing mass formed under vacuum and radiation. Exceptionally hard to mine, it is found only in deep orbital deposits.</VGE_Compressed_Plasteel.description>
+  <VGE_Compressed_Plasteel.label>compressed Polymer</VGE_Compressed_Plasteel.label>
+  <VGE_Compressed_Plasteel.description>An ultra-dense Polymer-bearing mass formed under vacuum and radiation. Exceptionally hard to mine, it is found only in deep orbital deposits.</VGE_Compressed_Plasteel.description>
   <VGE_Filth_DamagedSubstructure.description>Debris from damaged Hellion deck plating.</VGE_Filth_DamagedSubstructure.description>
   <VQEA_DestroyedSmallOxygenTank.description>A ruptured Hellion oxygen tank. It can no longer hold pressure, but some metal remains salvageable.</VQEA_DestroyedSmallOxygenTank.description>
   <VQEA_DestroyedGravExtender.description>A shattered Hellion lift-field amplifier with a few valuable components still intact.</VQEA_DestroyedGravExtender.description>

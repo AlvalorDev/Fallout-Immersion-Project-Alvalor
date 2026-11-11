@@ -9,6 +9,9 @@
     <description>A living FEV flora symbiote prepared for surgical grafting. West Tek plant prostheses consume one symbiote per operation.</description>
     <thingClass>ThingWithComps</thingClass>
     <category>Item</category>
+    <thingCategories>
+      <li>BodyParts</li>
+    </thingCategories>
     <resourceReadoutPriority>Middle</resourceReadoutPriority>
     <stackLimit>25</stackLimit>
     <useHitPoints>false</useHitPoints>

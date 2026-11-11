@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/FCP.Enlist.FactionEnlistOptionsDef[defName="FCP_Enlistment_Raiders"]/missionsMenuStartQuestKey[text()="FCP_Raiders_Menu_Missions_Start_Quest"]</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/FCP.Enlist.FactionEnlistOptionsDef[defName="FCP_Enlistment_Raiders"]/missionsMenuStartQuestKey</xpath>
+      <value>
+        <missionsMenuStartQuestKey>FIP_HHTools_FCP_Raiders_Missions_Accept</missionsMenuStartQuestKey>
+      </value>
+    </match>
+  </Operation>
+
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/FCP.Enlist.FactionEnlistOptionsDef[defName="FCP_Enlistment_Raiders"]/missionsQuestCost</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/FCP.Enlist.FactionEnlistOptionsDef[defName="FCP_Enlistment_Raiders"]/missionsQuestCost</xpath>
+      <value>
+        <missionsBountyRewardRange>30~80</missionsBountyRewardRange>
+      </value>
+    </match>
+  </Operation>
+
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/FCP.Enlist.FactionEnlistOptionsDef[defName="FCP_Enlistment_Raiders"]/missionsMenuStartQuestNoEnoughMoneyKey</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/FCP.Enlist.FactionEnlistOptionsDef[defName="FCP_Enlistment_Raiders"]/missionsMenuStartQuestNoEnoughMoneyKey</xpath>
+      <value>
+        <missionsMenuCollectBountyKey>FIP_HHTools_FCP_Raiders_Missions_Collect</missionsMenuCollectBountyKey>
+      </value>
+    </match>
+  </Operation>
+
+</Patch>

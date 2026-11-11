@@ -1,0 +1,141 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <GeneDef Name="RobCo_SynthCoreBase" Abstract="True">
+    <geneClass>FIP.RobCo.SynthGeneration.Gene_SynthCore</geneClass>
+    <displayCategory>Archite</displayCategory>
+    <iconPath>UI/Icons/Genes/Gene_ArchiteMetabolism</iconPath>
+    <canGenerateInGeneSet>false</canGenerateInGeneSet>
+    <selectionWeight>0</selectionWeight>
+    <biostatArc>1</biostatArc>
+    <biostatCpx>5</biostatCpx>
+    <biostatMet>0</biostatMet>
+    <immuneToToxGasExposure>true</immuneToToxGasExposure>
+    <exclusionTags>
+      <li>WestTek_SynthCore</li>
+    </exclusionTags>
+    <statFactors>
+      <ImmunityGainSpeed>3</ImmunityGainSpeed>
+      <MoveSpeed>1.1</MoveSpeed>
+    </statFactors>
+    <capMods>
+      <li>
+        <capacity>Manipulation</capacity>
+        <offset>0.1</offset>
+      </li>
+    </capMods>
+  </GeneDef>
+  <GeneDef ParentName="RobCo_SynthCoreBase">
+    <defName>RobCo_Gene_ArtificialIntelligence</defName>
+    <label>Artificial Intelligence</label>
+    <description>A stable artificial controller. The synthetic body resists disease, ignores toxic gas, reduces pain by 25 percentage points, has 10% greater health and movement speed, and gains 10 percentage points of manipulation. Intellectual work is disabled. Synth functions do not decay.</description>
+    <disabledWorkTags>Intellectual</disabledWorkTags>
+  </GeneDef>
+  <GeneDef ParentName="RobCo_SynthCoreBase">
+    <defName>RobCo_Gene_MemoryReset</defName>
+    <label>Memory Reset</label>
+    <description>An awakened synthetic mind. The synthetic body retains its disease resistance, toxic-gas immunity, 25-percentage-point pain reduction and modest physical improvements. No further synth-function loss occurs.</description>
+  </GeneDef>
+  <BackstoryDef>
+    <defName>RobCo_FactorySettings</defName>
+    <slot>Childhood</slot>
+    <title>Factory Settings</title>
+    <titleShort>Factory settings</titleShort>
+    <baseDesc>For as long as [PAWN_nameDef] can remember, [PAWN_pronoun] behaved like clockwork but never had any passion.</baseDesc>
+    <spawnCategories>
+      <li>RobCo_Factory</li>
+      <li>Offworld</li>
+      <li>Pirate</li>
+      <li>Outlander</li>
+      <li>Tribal</li>
+    </spawnCategories>
+  </BackstoryDef>
+  <BackstoryDef>
+    <defName>RobCo_FactoryMindset</defName>
+    <slot>Adulthood</slot>
+    <title>Factory Mindset</title>
+    <titleShort>Factory mindset</titleShort>
+    <baseDesc>[PAWN_nameDef] has [PAWN_possessive] routine burnt into [PAWN_possessive] memory.</baseDesc>
+    <spawnCategories>
+      <li>RobCo_Factory</li>
+    </spawnCategories>
+  </BackstoryDef>
+  <HediffDef>
+    <defName>RobCo_FactoryConditioning</defName>
+    <label>factory conditioning</label>
+    <description>Factory conditioning suppresses passions and reproduction until a memory reset replaces the Factory Settings background.</description>
+    <hediffClass>FIP.RobCo.SynthGeneration.Hediff_FactoryConditioning</hediffClass>
+    <isBad>false</isBad>
+    <scenarioCanAdd>false</scenarioCanAdd>
+    <everCurableByItem>false</everCurableByItem>
+    <preventsPregnancy>true</preventsPregnancy>
+    <initialSeverity>1</initialSeverity>
+    <stages>
+      <li>
+        <becomeVisible>false</becomeVisible>
+      </li>
+    </stages>
+  </HediffDef>
+  <ThoughtDef>
+    <defName>RobCo_FactorySettingsMood</defName>
+    <workerClass>FIP.RobCo.SynthGeneration.ThoughtWorker_FactorySettings</workerClass>
+    <validWhileDespawned>true</validWhileDespawned>
+    <stages>
+      <li>
+        <label>factory settings</label>
+        <description>My factory routines make life predictable.</description>
+        <baseMoodEffect>5</baseMoodEffect>
+      </li>
+    </stages>
+  </ThoughtDef>
+  <ThoughtDef>
+    <defName>RobCo_FactoryMindsetMood</defName>
+    <workerClass>FIP.RobCo.SynthGeneration.ThoughtWorker_FactoryMindset</workerClass>
+    <validWhileDespawned>true</validWhileDespawned>
+    <stages>
+      <li>
+        <label>factory mindset</label>
+        <description>My routine is burnt into my memory.</description>
+        <baseMoodEffect>2</baseMoodEffect>
+      </li>
+    </stages>
+  </ThoughtDef>
+  <PawnRenderTreeDef>
+    <defName>RobCo_Gen1EquippedMech</defName>
+    <root Class="PawnRenderNodeProperties_Parent">
+      <debugLabel>Gen1 mech root</debugLabel>
+      <tagDef>Root</tagDef>
+      <children>
+        <li>
+          <debugLabel>Mechanical frame</debugLabel>
+          <nodeClass>FIP.RobCo.SynthGeneration.PawnRenderNode_Gen1Frame</nodeClass>
+          <workerClass>PawnRenderNodeWorker_Body</workerClass>
+          <tagDef>Body</tagDef>
+          <children>
+            <li Class="PawnRenderNodeProperties_Parent">
+              <debugLabel>Body equipment</debugLabel>
+              <tagDef>ApparelBody</tagDef>
+              <baseLayer>20</baseLayer>
+            </li>
+          </children>
+        </li>
+        <li Class="PawnRenderNodeProperties_Parent">
+          <debugLabel>Head equipment anchor</debugLabel>
+          <tagDef>Head</tagDef>
+          <baseLayer>50</baseLayer>
+          <drawData>
+            <defaultData>
+              <offset>(0,0,0.3)</offset>
+            </defaultData>
+          </drawData>
+          <children>
+            <li Class="PawnRenderNodeProperties_Parent">
+              <debugLabel>Head equipment</debugLabel>
+              <tagDef>ApparelHead</tagDef>
+              <baseLayer>70</baseLayer>
+            </li>
+          </children>
+        </li>
+      </children>
+    </root>
+  </PawnRenderTreeDef>
+</Defs>

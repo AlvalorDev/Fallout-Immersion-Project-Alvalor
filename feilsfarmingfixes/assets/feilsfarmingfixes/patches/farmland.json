@@ -1,4 +1,0 @@
-[
-  { op: "replace", file: "game:blocktypes/soil/farmland.json", path: "/class", value: "FeilsFarmingFarmland" },
-  { op: "replace", file: "game:blocktypes/soil/farmland.json", path: "/entityClass", value: "FeilsFarmingFarmland" }
-]

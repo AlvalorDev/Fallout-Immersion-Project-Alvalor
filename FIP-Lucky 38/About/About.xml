@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?>
+﻿<?xml version="1.0" encoding="utf-8"?>
 <ModMetaData>
   <packageId>FIP.Lucky38</packageId>
   <name>FIP - Lucky 38</name>
@@ -36,5 +36,6 @@
     <li>VanillaExpanded.VPlantsE</li>
     <li>zal.smallhotspring</li>
     <li>zal.spaceports</li>
+    <li>MrHydralisk.VOEAdditionalOutposts</li>
   </loadAfter>
 </ModMetaData>

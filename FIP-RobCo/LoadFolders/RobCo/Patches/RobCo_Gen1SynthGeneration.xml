@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ThingDef[@Name="RobCo_Gen1SynthBase"]/race/intelligence</xpath>
+    <value>
+      <intelligence>ToolUser</intelligence>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ThingDef[@Name="RobCo_Gen1SynthBase"]/race/renderTree</xpath>
+    <value>
+      <renderTree>RobCo_Gen1EquippedMech</renderTree>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/GeneDef[defName="RobCo_Gene_SynthComponents"]/geneClass</xpath>
+    <value>
+      <geneClass>FIP.RobCo.SynthGeneration.Gene_SynthCore</geneClass>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/GeneDef[defName="RobCo_Gene_SynthComponents"]/sterilize</xpath>
+    <value>
+      <sterilize>false</sterilize>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/GeneDef[defName="RobCo_Gene_DreadfullyDistinct"]/painFactor</xpath>
+    <value>
+      <painFactor>1</painFactor>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/GeneDef[defName="RobCo_Gene_SynthComponents"]</xpath>
+    <value>
+      <displayCategory>Archite</displayCategory>
+      <statFactors>
+        <ImmunityGainSpeed>3</ImmunityGainSpeed>
+        <MoveSpeed>1.1</MoveSpeed>
+      </statFactors>
+      <capMods>
+        <li>
+          <capacity>Manipulation</capacity>
+          <offset>0.1</offset>
+        </li>
+      </capMods>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/GeneDef[defName="RobCo_Gene_Courser"]</xpath>
+    <value>
+      <geneClass>FIP.RobCo.SynthGeneration.Gene_SynthCore</geneClass>
+      <displayCategory>Archite</displayCategory>
+      <statFactors>
+        <ImmunityGainSpeed>6</ImmunityGainSpeed>
+        <MoveSpeed>1.25</MoveSpeed>
+        <MeleeDamageFactor>2</MeleeDamageFactor>
+      </statFactors>
+      <capMods>
+        <li>
+          <capacity>Manipulation</capacity>
+          <offset>0.35</offset>
+        </li>
+        <li>
+          <capacity>Moving</capacity>
+          <offset>0.25</offset>
+        </li>
+        <li>
+          <capacity>Sight</capacity>
+          <offset>0.25</offset>
+        </li>
+        <li>
+          <capacity>Consciousness</capacity>
+          <offset>0.15</offset>
+        </li>
+      </capMods>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/GeneDef[defName="RobCo_Gene_Courser"]/biostatArc</xpath>
+    <value>
+      <biostatArc>3</biostatArc>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/XenotypeDef[defName="RobCo_Gen2Synth"]/genes</xpath>
+    <value>
+      <genes>
+        <li>RobCo_Gene_ArtificialIntelligence</li>
+        <li>RobCo_Gene_SystemOfCells</li>
+        <li>RobCo_Gene_WithinOneStem</li>
+        <li>RobCo_Gene_DreadfullyDistinct</li>
+        <li>RobCo_Gene_TallWhiteFountain</li>
+        <li>RobCo_Gene_Interlinked</li>
+        <li>RobCo_Gene_AgainstTheDark</li>
+        <li>RobCo_Gene_BloodBlackNothingness</li>
+        <li>RobCo_Gene_SynthBody</li>
+      </genes>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/XenotypeDef[defName="RobCo_Gen3Synth"]/genes</xpath>
+    <value>
+      <genes>
+        <li>RobCo_Gene_SynthComponents</li>
+        <li>RobCo_Gene_SystemOfCells</li>
+        <li>RobCo_Gene_WithinOneStem</li>
+        <li>RobCo_Gene_DreadfullyDistinct</li>
+        <li>RobCo_Gene_TallWhiteFountain</li>
+        <li>RobCo_Gene_Interlinked</li>
+        <li>RobCo_Gene_AgainstTheDark</li>
+        <li>RobCo_Gene_BloodBlackNothingness</li>
+      </genes>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/XenotypeDef[defName="RobCo_Gen4Synth"]/genes</xpath>
+    <value>
+      <genes>
+        <li>RobCo_Gene_Courser</li>
+        <li>RobCo_Gene_SystemOfCells</li>
+        <li>RobCo_Gene_WithinOneStem</li>
+        <li>RobCo_Gene_DreadfullyDistinct</li>
+        <li>RobCo_Gene_TallWhiteFountain</li>
+        <li>RobCo_Gene_Interlinked</li>
+        <li>RobCo_Gene_AgainstTheDark</li>
+        <li>RobCo_Gene_BloodBlackNothingness</li>
+      </genes>
+    </value>
+  </Operation>
+</Patch>

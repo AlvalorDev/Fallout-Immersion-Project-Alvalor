@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <ComplementaryOdyssey.Settings.VacRoofPatches>Enable Hellion roof patches. (Can be disabled in case of compatibility issues with another roof mod, but this will make the Hellion roof act as a normal roof. Requires a game restart.)</ComplementaryOdyssey.Settings.VacRoofPatches>
+  <ComplementaryOdyssey.Settings.VacRoofPoweredAfterLanding>All Hellion roof tiles will remain powered for {0} after a Hellion landing. (Needed to prevent oxygen loss upon landing.)</ComplementaryOdyssey.Settings.VacRoofPoweredAfterLanding>
+  <ComplementaryOdyssey.Deployable.Gizmo.isAutoDeploying.Desc>Will automatically deploy {0} when the Hellion lands.</ComplementaryOdyssey.Deployable.Gizmo.isAutoDeploying.Desc>
+</LanguageData>

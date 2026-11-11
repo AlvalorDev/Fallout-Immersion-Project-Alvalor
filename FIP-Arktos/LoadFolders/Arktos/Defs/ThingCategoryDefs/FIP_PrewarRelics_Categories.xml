@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThingCategoryDef>
+    <defName>FIP_PrewarRelics</defName>
+    <label>pre-war relics</label>
+    <parent>ResourcesRaw</parent>
+  </ThingCategoryDef>
+  <ThingCategoryDef>
+    <defName>FIP_SnowGlobes</defName>
+    <label>snow globes</label>
+    <parent>FIP_PrewarRelics</parent>
+  </ThingCategoryDef>
+</Defs>

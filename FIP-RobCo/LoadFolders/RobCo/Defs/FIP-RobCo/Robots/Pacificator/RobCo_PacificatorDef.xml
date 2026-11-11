@@ -3,6 +3,7 @@
 	<ThingDef Name="RobCo_PacificatorBase" ParentName="BaseMechanoid" Abstract="True">
 		<statBases>
 			<MarketValue>3000</MarketValue>
+			<Mass>80</Mass>
 			<MoveSpeed>3.0</MoveSpeed>
 			<ArmorRating_Blunt>0.30</ArmorRating_Blunt>
 			<ArmorRating_Sharp>0.50</ArmorRating_Sharp>
@@ -14,7 +15,7 @@
 			<thinkTreeMain>Mechanoid</thinkTreeMain>
 			<soundCallIntervalRange>6000~12000</soundCallIntervalRange>
 			<soundCallIntervalFriendlyFactor>2</soundCallIntervalFriendlyFactor>
-			<baseBodySize>1.5</baseBodySize>
+			<baseBodySize>2.5</baseBodySize>
 			<baseHealthScale>4.0</baseHealthScale>
 			<mechWeightClass>Medium</mechWeightClass>
 			<lifeStageAges>
@@ -130,7 +131,48 @@
 	<RecipeDef ParentName="RobCo_PacificatorBase_Recipe">
 		<defName>RobCo_Pacificator_Recipe</defName>
 		<label>restore pacificator</label>
-		<description>Restore the unique Pacificator chassis recovered from the RobCo vault. The platinum chip is integrated into its command system and consumed permanently.</description>
+		<description>Restore the unique hostile Pacificator chassis recovered from the RobCo vault as a colony-controlled unit. The platinum chip is integrated into its command system and consumed permanently.</description>
+		<ingredients Inherit="False">
+			<li>
+				<filter>
+					<thingDefs>
+						<li>Corpse_RobCo_Pacificator</li>
+					</thingDefs>
+					<specialFiltersToAllow>
+						<li>AllowCorpsesMechEnemy</li>
+					</specialFiltersToAllow>
+				</filter>
+				<count>1</count>
+			</li>
+			<li>
+				<filter><thingDefs><li>Steel</li></thingDefs></filter>
+				<count>600</count>
+			</li>
+			<li>
+				<filter><thingDefs><li>Plasteel</li></thingDefs></filter>
+				<count>450</count>
+			</li>
+			<li>
+				<filter><thingDefs><li>ComponentSpacer</li></thingDefs></filter>
+				<count>6</count>
+			</li>
+			<li>
+				<filter><thingDefs><li>Uranium</li></thingDefs></filter>
+				<count>50</count>
+			</li>
+			<li>
+				<filter><thingDefs><li>RobCo_PlatinumChip</li></thingDefs></filter>
+				<count>1</count>
+			</li>
+		</ingredients>
+		<fixedIngredientFilter>
+			<specialFiltersToAllow>
+				<li>AllowCorpsesMechEnemy</li>
+			</specialFiltersToAllow>
+		</fixedIngredientFilter>
+		<forceHiddenSpecialFilters>
+			<li>AllowCorpsesMechEnemy</li>
+		</forceHiddenSpecialFilters>
 		<researchPrerequisites>
 			<li>RobCo_OS</li>
 			<li>RobCo_Choice_Pacificator</li>
@@ -146,8 +188,49 @@
 	<RecipeDef ParentName="RobCo_PacificatorBase_Recipe">
 		<defName>RobCo_RepairPacificator</defName>
 		<label>repair pacificator</label>
-		<description>Repair a destroyed Pacificator. The platinum chip is integrated into its command system and consumed permanently.</description>
+		<description>Repair and reactivate a destroyed colony-controlled Pacificator. The platinum chip is integrated into its command system and consumed permanently.</description>
 		<mechResurrection>true</mechResurrection>
+		<ingredients Inherit="False">
+			<li>
+				<filter>
+					<thingDefs>
+						<li>Corpse_RobCo_Pacificator</li>
+					</thingDefs>
+					<specialFiltersToAllow>
+						<li>AllowCorpsesMechFriendly</li>
+					</specialFiltersToAllow>
+				</filter>
+				<count>1</count>
+			</li>
+			<li>
+				<filter><thingDefs><li>Steel</li></thingDefs></filter>
+				<count>600</count>
+			</li>
+			<li>
+				<filter><thingDefs><li>Plasteel</li></thingDefs></filter>
+				<count>450</count>
+			</li>
+			<li>
+				<filter><thingDefs><li>ComponentSpacer</li></thingDefs></filter>
+				<count>6</count>
+			</li>
+			<li>
+				<filter><thingDefs><li>Uranium</li></thingDefs></filter>
+				<count>50</count>
+			</li>
+			<li>
+				<filter><thingDefs><li>RobCo_PlatinumChip</li></thingDefs></filter>
+				<count>1</count>
+			</li>
+		</ingredients>
+		<fixedIngredientFilter>
+			<specialFiltersToAllow>
+				<li>AllowCorpsesMechFriendly</li>
+			</specialFiltersToAllow>
+		</fixedIngredientFilter>
+		<forceHiddenSpecialFilters>
+			<li>AllowCorpsesMechFriendly</li>
+		</forceHiddenSpecialFilters>
 		<researchPrerequisites>
 			<li>RobCo_OS</li>
 			<li>RobCo_Choice_Pacificator</li>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <FIP_Bubbles_ColorScheme>Color scheme</FIP_Bubbles_ColorScheme>
+  <FIP_Bubbles_EastCoast>East Coast</FIP_Bubbles_EastCoast>
+  <FIP_Bubbles_EastCoastDescription>Green terminal palette inspired by Fallout 3 and the East Coast Pip-Boy interface.</FIP_Bubbles_EastCoastDescription>
+  <FIP_Bubbles_Mojave>Mojave</FIP_Bubbles_Mojave>
+  <FIP_Bubbles_MojaveDescription>Amber dialogue palette inspired by Fallout: New Vegas.</FIP_Bubbles_MojaveDescription>
+  <FIP_Bubbles_ApplyHint>The selected scheme is saved and applied to all Interaction Bubbles immediately.</FIP_Bubbles_ApplyHint>
+</LanguageData>

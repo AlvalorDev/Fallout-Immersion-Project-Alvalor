@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThingDef ParentName="ChunkRockBase">
+    <defName>FIP_PileOfRubble</defName>
+    <label>pile of rubble</label>
+    <description>A pile of broken stone and old construction material. Cut it into concrete bricks or consume it while searching for buried junk. The two stonecutter recipes recover different materials.</description>
+    <thingClass>FIP.PrewarRelics.Thing_PileOfRubble</thingClass>
+    <graphicData>
+      <color>(112,108,102)</color>
+      <texPath>FIP-Arktos/PrewarRelics/Things/Item/Rubble/Arktos_PileOfRubble</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <statBases>
+      <Mass>25</Mass>
+    </statBases>
+    <soundDrop>ChunkRock_Drop</soundDrop>
+    <butcherProducts>
+      <FIP_Concrete>20</FIP_Concrete>
+    </butcherProducts>
+  </ThingDef>
+  <ThingDef ParentName="GraniteBase">
+    <defName>FIP_RubbleBlock</defName>
+    <label>rubble</label>
+    <description>Compacted pre-war debris, worked and mined like ordinary stone.</description>
+    <graphicData>
+      <color>(112,108,102)</color>
+      <texPath>FIP-Arktos/PrewarRelics/Things/Building/Rubble/Arktos_RubbleRockAtlas</texPath>
+    </graphicData>
+    <statBases>
+      <MaxHitPoints>900</MaxHitPoints>
+    </statBases>
+    <building>
+      <isNaturalRock>true</isNaturalRock>
+      <isResourceRock>false</isResourceRock>
+      <mineableThing>FIP_PileOfRubble</mineableThing>
+      <mineableDropChance>0.25</mineableDropChance>
+      <mineableYieldWasteable>false</mineableYieldWasteable>
+      <smoothedThing>FIP_SmoothedRubble</smoothedThing>
+      <biomeSpecific>true</biomeSpecific>
+    </building>
+  </ThingDef>
+  <ThingDef ParentName="StoneBlocksBase">
+    <defName>FIP_Concrete</defName>
+    <label>concrete bricks</label>
+    <description>Recovered masonry blocks. They serve the same building purposes and have the same properties as granite blocks.</description>
+    <graphicData>
+      <texPath>Things/Item/Resource/StoneBlocks</texPath>
+      <graphicClass>Graphic_StackCount</graphicClass>
+      <color>(112,108,102)</color>
+    </graphicData>
+    <statBases>
+      <Mass>1.25</Mass>
+      <SharpDamageMultiplier>0.65</SharpDamageMultiplier>
+    </statBases>
+    <stuffProps>
+      <color>(112,108,102)</color>
+      <soundImpactBullet>BulletImpact_Ground</soundImpactBullet>
+      <soundMeleeHitSharp>MeleeHit_Stone</soundMeleeHitSharp>
+      <soundMeleeHitBlunt>MeleeHit_Stone</soundMeleeHitBlunt>
+      <soundImpactMelee>Pawn_Melee_Punch_HitBuilding_Stone</soundImpactMelee>
+      <stuffAdjective>concrete</stuffAdjective>
+      <statFactors>
+        <MaxHitPoints>1.7</MaxHitPoints>
+      </statFactors>
+      <canSuggestUseDefaultStuff>true</canSuggestUseDefaultStuff>
+    </stuffProps>
+  </ThingDef>
+  <RecipeDef ParentName="MakeStoneBlocksBase">
+    <defName>FIP_MakeConcreteFromRubble</defName>
+    <label>make concrete bricks</label>
+    <description>Cut one pile of rubble into 20 concrete bricks, like ordinary stonecutting. Occasionally recover a small amount of wood or steel, one toxic wastepack, or nothing extra. This consumes the pile and does not roll the junk-search loot pool.</description>
+    <jobString>Making concrete bricks.</jobString>
+    <ingredients>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>FIP_PileOfRubble</li>
+          </thingDefs>
+        </filter>
+        <count>1</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs>
+        <li>FIP_PileOfRubble</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+    <products>
+      <FIP_Concrete>20</FIP_Concrete>
+    </products>
+  </RecipeDef>
+  <ThingDef ParentName="GraniteBase">
+    <defName>FIP_SmoothedRubble</defName>
+    <label>smoothed rubble</label>
+    <description>Compacted rubble with a dressed stone surface.</description>
+    <uiIconPath>Things/Building/Linked/WallSmooth_MenuIcon</uiIconPath>
+    <graphicData>
+      <texPath>FIP-Arktos/PrewarRelics/Things/Building/Rubble/Arktos_RubbleSmoothAtlas</texPath>
+      <color>(112,108,102)</color>
+    </graphicData>
+    <statBases>
+      <Beauty>1</Beauty>
+      <MarketValue>7</MarketValue>
+    </statBases>
+    <building>
+      <isNaturalRock>false</isNaturalRock>
+      <canBuildNonEdificesUnder>true</canBuildNonEdificesUnder>
+      <artificialForMeditationPurposes>false</artificialForMeditationPurposes>
+      <smoothedThing />
+      <paintable>true</paintable>
+      <mineableThing>FIP_PileOfRubble</mineableThing>
+    </building>
+    <saveCompressible>false</saveCompressible>
+    <repairEffect>Repair</repairEffect>
+  </ThingDef>
+</Defs>

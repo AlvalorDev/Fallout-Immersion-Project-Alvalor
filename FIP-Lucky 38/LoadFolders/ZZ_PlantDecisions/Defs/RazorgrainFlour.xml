@@ -1,0 +1,31 @@
+<Defs>
+  <RecipeDef MayRequire="VanillaExpanded.VCookE">
+    <defName>FIP_MillRazorgrain</defName>
+    <label>mill razorgrain into flour</label>
+    <description>Grind razorgrain into flour for baking and brewing.</description>
+    <jobString>Milling razorgrain.</jobString>
+    <workAmount>300</workAmount>
+    <ingredients>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>FCP_Raw_Razorgrain</li>
+          </thingDefs>
+        </filter>
+        <count>10</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs>
+        <li>FCP_Raw_Razorgrain</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+    <products>
+      <VCE_Flour>10</VCE_Flour>
+    </products>
+    <recipeUsers>
+      <li>ElectricStove</li>
+      <li>FueledStove</li>
+    </recipeUsers>
+  </RecipeDef>
+</Defs>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <FineTileVacstone.label>fine Moonstone tile</FineTileVacstone.label>
+  <Tile_MorbidVacstone.label>morbid Moonstone tile</Tile_MorbidVacstone.label>
+  <Tile_SpikecoreVacstone.label>Moonstone spikecore tile</Tile_SpikecoreVacstone.label>
+  <Tile_TotemicVacstone.label>totemic Moonstone tile</Tile_TotemicVacstone.label>
+  <TileVacstone.label>Moonstone tile</TileVacstone.label>
+  <FlagstoneVacstone.label>Moonstone flagstone</FlagstoneVacstone.label>
+  <VGE_Compressed_Vacstone_Floor.label>compressed Moonstone</VGE_Compressed_Vacstone_Floor.label>
+  <Vacstone_Rough.label>rough Moonstone</Vacstone_Rough.label>
+  <Vacstone_Rough.description>Rough, natural Moonstone ground.</Vacstone_Rough.description>
+  <Vacstone_RoughHewn.label>rough-hewn Moonstone</Vacstone_RoughHewn.label>
+  <Vacstone_RoughHewn.description>Roughly cut natural Moonstone floor.</Vacstone_RoughHewn.description>
+  <Vacstone_Smooth.label>smooth Moonstone</Vacstone_Smooth.label>
+  <Vacstone_Smooth.description>Smoothed natural Moonstone floor.</Vacstone_Smooth.description>
+</LanguageData>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <BackstoryDef>
+    <defName>RobCo_Gen1SynthAssembly</defName>
+    <slot>Childhood</slot>
+    <title>Factory assembly</title>
+    <titleShort>Assembled</titleShort>
+    <baseDesc>[PAWN_nameDef] was assembled as a first-generation synthetic frame. Factory calibration and diagnostic routines took the place of a human childhood.</baseDesc>
+    <spawnCategories>
+      <li>RobCo_Gen1SynthFactory</li>
+    </spawnCategories>
+  </BackstoryDef>
+  <BackstoryDef>
+    <defName>RobCo_Gen1SynthService</defName>
+    <slot>Adulthood</slot>
+    <title>Synthetic service</title>
+    <titleShort>Synth</titleShort>
+    <baseDesc>[PAWN_nameDef] operated according to programmed service routines. These records describe machine service rather than a human life history.</baseDesc>
+    <spawnCategories>
+      <li>RobCo_Gen1SynthFactory</li>
+    </spawnCategories>
+  </BackstoryDef>
+</Defs>

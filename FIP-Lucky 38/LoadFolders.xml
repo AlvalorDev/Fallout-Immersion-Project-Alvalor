@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?>
+﻿<?xml version="1.0" encoding="utf-8"?>
 <loadFolders>
   <v1.6>
     <li>LoadFolders/Lucky38</li>
@@ -28,6 +28,9 @@
     <li IfModActiveAll="FIP.RobCo,GonDragon.MechanoidWaiter">LoadFolders/MechanoidWaiter_RobCo</li>
     <li IfModActiveAll="FIP.RobCo,GonDragon.MechanoidWaiter,Orion.Gastronomy">LoadFolders/MechanoidWaiter_RobCo_Gastronomy</li>
     <li IfModActiveAll="Adamas.Storefront,FIP.RobCo,GonDragon.MechanoidWaiter">LoadFolders/MechanoidWaiter_RobCo_Storefront</li>
+    <li IfModActive="Rick.FCP.Plants">LoadFolders/FCP_PlantDuplicates</li>
+    <li IfModActive="Rick.FCP.Plants">LoadFolders/ZZ_PlantDecisions</li>
+    <li IfModActiveAll="MrHydralisk.VOEAdditionalOutposts,VanillaExpanded.VCookESushi">LoadFolders/Outposts_Sushi</li>
   </v1.6>
   <v1.7>
     <li>LoadFolders/Lucky38</li>
@@ -57,5 +60,8 @@
     <li IfModActiveAll="FIP.RobCo,GonDragon.MechanoidWaiter">LoadFolders/MechanoidWaiter_RobCo</li>
     <li IfModActiveAll="FIP.RobCo,GonDragon.MechanoidWaiter,Orion.Gastronomy">LoadFolders/MechanoidWaiter_RobCo_Gastronomy</li>
     <li IfModActiveAll="Adamas.Storefront,FIP.RobCo,GonDragon.MechanoidWaiter">LoadFolders/MechanoidWaiter_RobCo_Storefront</li>
+    <li IfModActive="Rick.FCP.Plants">LoadFolders/FCP_PlantDuplicates</li>
+    <li IfModActive="Rick.FCP.Plants">LoadFolders/ZZ_PlantDecisions</li>
+    <li IfModActiveAll="MrHydralisk.VOEAdditionalOutposts,VanillaExpanded.VCookESushi">LoadFolders/Outposts_Sushi</li>
   </v1.7>
 </loadFolders>

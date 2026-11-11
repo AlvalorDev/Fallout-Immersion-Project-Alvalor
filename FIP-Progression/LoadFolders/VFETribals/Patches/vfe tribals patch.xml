@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Patch>
+<!-- hmm -->
+  <!-- <Operation Class="PatchOperationAddModExtension">
+    <xpath>Defs/VFETribals.TribalResearchProjectDef[defName="VFET_Fire" or defName="VFET_Culture" or defName="VFET_Agriculture" or defName="VFET_Weapons" or defName="VFET_Construction" or defName="VFET_Furniture"]</xpath>
+    <value>
+    </value>
+  </Operation> -->
+
+  <Operation Class="PatchOperationAddModExtension">
+    <xpath>Defs/VFETribals.TribalResearchProjectDef[defName="VFET_Fire" or defName="VFET_Culture" or defName="VFET_AnimalHandling" or defName="VFET_Agriculture" or defName="VFET_Tribalwear" or defName="VFET_Mining" or defName="VFET_Construction" or defName="VFET_Furniture" or defName="VFET_Hunting" or defName="VFET_Weapons" or defName="VFET_Bow"]</xpath>
+    <value>
+    </value>
+  </Operation>
+
+
+<Operation Class="PatchOperationAddModExtension">
+    <xpath>Defs/VFETribals.TribalResearchProjectDef[defName="VFET_Fire"]</xpath>
+  <value>
+    <li Class="FIP.Progression.ResearchIconExtension">
+      <texPath>ResearchIcons/Campfire</texPath>
+      <!-- <markerTexPath>marker icon</markerTexPath> -->
+    </li>
+  </value>
+</Operation>
+
+<Operation Class="PatchOperationAddModExtension">
+    <xpath>Defs/VFETribals.TribalResearchProjectDef[defName="VFET_Culture"]</xpath>
+  <value>
+    <li Class="FIP.Progression.ResearchIconExtension">
+      <texPath>ResearchIcons/Culture</texPath>
+      <!-- <markerTexPath>marker icon</markerTexPath> -->
+    </li>
+  </value>
+</Operation>
+
+
+<Operation Class="PatchOperationAddModExtension">
+    <xpath>Defs/VFETribals.TribalResearchProjectDef[defName="VFET_Construction"]</xpath>
+  <value>
+    <li Class="FIP.Progression.ResearchIconExtension">
+      <texPath>ResearchIcons/Construction</texPath>
+      <!-- <markerTexPath>marker icon</markerTexPath> -->
+    </li>
+  </value>
+</Operation>
+
+
+<Operation Class="PatchOperationAddModExtension">
+    <xpath>Defs/VFETribals.TribalResearchProjectDef[defName="VFET_Agriculture"]</xpath>
+  <value>
+    <li Class="FIP.Progression.ResearchIconExtension">
+      <texPath>ResearchIcons/Agriculture</texPath>
+      <!-- <markerTexPath>marker icon</markerTexPath> -->
+    </li>
+  </value>
+</Operation>
+
+<Operation Class="PatchOperationAddModExtension">
+    <xpath>Defs/VFETribals.TribalResearchProjectDef[defName="VFET_Mining"]</xpath>
+  <value>
+    <li Class="FIP.Progression.ResearchIconExtension">
+      <texPath>ResearchIcons/Mine</texPath>
+      <!-- <markerTexPath>marker icon</markerTexPath> -->
+    </li>
+  </value>
+</Operation>
+
+<Operation Class="PatchOperationAddModExtension">
+    <xpath>Defs/VFETribals.TribalResearchProjectDef[defName="VFET_Hunting"]</xpath>
+  <value>
+    <li Class="FIP.Progression.ResearchIconExtension">
+      <texPath>ResearchIcons/Hunt</texPath>
+      <!-- <markerTexPath>marker icon</markerTexPath> -->
+    </li>
+  </value>
+</Operation>
+
+<Operation Class="PatchOperationAddModExtension">
+    <xpath>Defs/VFETribals.TribalResearchProjectDef[defName="VFET_AnimalHandling"]</xpath>
+  <value>
+    <li Class="FIP.Progression.ResearchIconExtension">
+      <texPath>ResearchIcons/Tame</texPath>
+      <!-- <markerTexPath>marker icon</markerTexPath> -->
+    </li>
+  </value>
+</Operation>
+</Patch>

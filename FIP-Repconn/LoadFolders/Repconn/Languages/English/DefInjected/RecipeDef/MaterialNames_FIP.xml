@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <Make_StoneBlocksVacstone.label>make Moonstone blocks</Make_StoneBlocksVacstone.label>
+  <Make_StoneBlocksVacstone.description>Cuts Moonstone chunks into usable blocks.</Make_StoneBlocksVacstone.description>
+  <Make_GravlitePanel.label>make Saturnite</Make_GravlitePanel.label>
+  <Make_GravlitePanel.description>Make an Saturnite.</Make_GravlitePanel.description>
+  <Make_GravlitePanelBulk.label>make Saturnite x4</Make_GravlitePanelBulk.label>
+  <Make_GravlitePanelBulk.description>Make Saturnite x4.</Make_GravlitePanelBulk.description>
+</LanguageData>

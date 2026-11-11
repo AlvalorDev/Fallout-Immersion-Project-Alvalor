@@ -1,5 +1,13 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <Patch>
+    <!-- Make the custom prototype reconstruction gantry a valid mech-gestator bill giver. -->
+    <Operation Class="PatchOperationAdd">
+        <xpath>/Defs/WorkGiverDef[defName="DoBillsMechGestator"]/fixedBillGiverDefs</xpath>
+        <value>
+            <li>RobCo_UndergroundMechanicLair</li>
+        </value>
+    </Operation>
+
     <!-- Resurrection Patches -->
     <Operation Class="PatchOperationAdd">
         <xpath>/Defs/RecipeDef[defName="ResurrectLightMech"]/fixedIngredientFilter/thingDefs</xpath>

@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <FIP_PrewarRelics_SalvageFound>{0_labelShort} recovered {1} from the rubble.</FIP_PrewarRelics_SalvageFound>
+  <FIP_PrewarRelics_SalvageEmpty>{0_labelShort} found nothing useful in the rubble.</FIP_PrewarRelics_SalvageEmpty>
+</LanguageData>

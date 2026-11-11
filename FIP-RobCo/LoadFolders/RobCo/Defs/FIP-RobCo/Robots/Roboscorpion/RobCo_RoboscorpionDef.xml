@@ -3,6 +3,7 @@
 	<ThingDef Name="RobCo_RoboscorpionBase" ParentName="BaseMechanoid" Abstract="True">
 		<statBases>
 			<MarketValue>3000</MarketValue>
+			<Mass>53.3333</Mass>
 			<MoveSpeed>3.0</MoveSpeed>
 			<ArmorRating_Blunt>0.30</ArmorRating_Blunt>
 			<ArmorRating_Sharp>0.50</ArmorRating_Sharp>
@@ -112,6 +113,12 @@
 		<defName>RobCo_RoboScorpionQueen</defName>
 		<label>giant roboscorpion queen</label>
 		<description>An enormous experimental Roboscorpion built by the Big MT Think Tank as a battlefield-intelligence testbed. Its reinforced carapace, oversized pincers, and high-output tail weapon turn the familiar design into a walking siege engine. The queen's adaptive combat routines were created to study how long a machine could keep learning after every sensible safety limit had been removed.</description>
+		<statBases>
+			<Mass>80</Mass>
+		</statBases>
+		<race>
+			<baseBodySize>2.5</baseBodySize>
+		</race>
 	</ThingDef>
 
 	<PawnKindDef ParentName="RobCo_HugeRobotKind">

@@ -15,13 +15,19 @@
     <xpath>Defs/ThingDef[defName="Plant_TreeGauranlen"]/plant/immatureGraphicPath</xpath>
     <value><immatureGraphicPath>FIP-Greenway/Tree/Treefather/Greenway_TreefatherB</immatureGraphicPath></value>
   </Operation>
-  <Operation Class="PatchOperationReplace">
+  <Operation Class="PatchOperationConditional">
     <xpath>Defs/ThingDef[defName="Plant_TreeGauranlen"]/plant/snowOverlayGraphicPath</xpath>
-    <value><snowOverlayGraphicPath>FIP-Greenway/Tree/Treefather/Greenway_TreefatherB</snowOverlayGraphicPath></value>
+    <match Class="PatchOperationReplace">
+      <xpath>Defs/ThingDef[defName="Plant_TreeGauranlen"]/plant/snowOverlayGraphicPath</xpath>
+      <value><snowOverlayGraphicPath>FIP-Greenway/Tree/Treefather/Greenway_TreefatherB</snowOverlayGraphicPath></value>
+    </match>
   </Operation>
-  <Operation Class="PatchOperationReplace">
+  <Operation Class="PatchOperationConditional">
     <xpath>Defs/ThingDef[defName="Plant_TreeGauranlen"]/plant/immatureSnowOverlayGraphicPath</xpath>
-    <value><immatureSnowOverlayGraphicPath>FIP-Greenway/Tree/Treefather/Greenway_TreefatherB</immatureSnowOverlayGraphicPath></value>
+    <match Class="PatchOperationReplace">
+      <xpath>Defs/ThingDef[defName="Plant_TreeGauranlen"]/plant/immatureSnowOverlayGraphicPath</xpath>
+      <value><immatureSnowOverlayGraphicPath>FIP-Greenway/Tree/Treefather/Greenway_TreefatherB</immatureSnowOverlayGraphicPath></value>
+    </match>
   </Operation>
   <Operation Class="PatchOperationReplace">
     <xpath>Defs/ThingDef[defName="ChoppedStump_Gauranlen"]/graphicData/texPath</xpath>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/WorldObjectDef[defName="Outpost_Restaurant"]/modExtensions/li[@Class="VOEAdditionalOutposts.OutpostExtension_ChooseFloat"]/ResultOptions/li[Thing="VCE_Chirashizushi" or Thing="VCE_Norimaki" or Thing="VCE_Uramaki" or Thing="VCE_Nigiri" or Thing="VCE_Temaki" or Thing="VCE_Futomaki" or Thing="VCE_Gunkanmaki" or Thing="VCE_Oshizushi"][not(Thing=/Defs/ThingDef/defName)]</xpath>
+    <match Class="PatchOperationRemove">
+      <xpath>Defs/WorldObjectDef[defName="Outpost_Restaurant"]/modExtensions/li[@Class="VOEAdditionalOutposts.OutpostExtension_ChooseFloat"]/ResultOptions/li[Thing="VCE_Chirashizushi" or Thing="VCE_Norimaki" or Thing="VCE_Uramaki" or Thing="VCE_Nigiri" or Thing="VCE_Temaki" or Thing="VCE_Futomaki" or Thing="VCE_Gunkanmaki" or Thing="VCE_Oshizushi"][not(Thing=/Defs/ThingDef/defName)]</xpath>
+    </match>
+  </Operation>
+</Patch>

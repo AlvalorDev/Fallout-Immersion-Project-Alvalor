@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <FIPProgression_RestrictResearchTechLevel>Restrict research to current tech level</FIPProgression_RestrictResearchTechLevel>
+  <FIPProgression_RestrictViewingFutureTechLevels>Hide research from future tech levels</FIPProgression_RestrictViewingFutureTechLevels>
+  <FIPProgression_RestrictViewingFutureProjects>Hide future research projects</FIPProgression_RestrictViewingFutureProjects>
+  <FIPProgression_EnableTechAdvancement>Enable tech advancement system</FIPProgression_EnableTechAdvancement>
+  <FIPProgression_DisableVFETribalsAdvancement>Disable VFE Tribals tech advancement</FIPProgression_DisableVFETribalsAdvancement>
+  <FIPProgression_StartCollapsed>All research nodes unlocked via scenario start collapsed</FIPProgression_StartCollapsed>
+  <FIPProgression_NeverCollapseFoundations>Never auto-collapse foundation nodes</FIPProgression_NeverCollapseFoundations>
+  <FIPProgression_DynamicScalingMode>Dynamic scaling mode</FIPProgression_DynamicScalingMode>
+  <FIPProgression_DynamicScalingModeDesc>Foundations keep the normal node size and are drawn as squares instead of circles, and every node grows with the number of research projects that branch off it.</FIPProgression_DynamicScalingModeDesc>
+  <FIPProgression_ShowHistoricalPrerequisites>Show historical prerequisites in era tabs</FIPProgression_ShowHistoricalPrerequisites>
+  <FIPProgression_ShowHistoricalPrerequisitesDesc>Instead of branching every project straight off its era node, draw the actual prerequisite projects from earlier eras as darkened, non-interactive nodes in between.</FIPProgression_ShowHistoricalPrerequisitesDesc>
+  <FIPProgression_ZoomToCursor>Zoom toward the mouse cursor</FIPProgression_ZoomToCursor>
+  <FIPProgression_ZoomToCursorDesc>Scrolling zooms in on whatever is under the cursor instead of the centre of the view.</FIPProgression_ZoomToCursorDesc>
+  <FIPProgression_CollapseOnCompletion>Collapse node on research completion</FIPProgression_CollapseOnCompletion>
+  <FIPProgression_MaxExpandedNodes>Max expanded nodes ({0})</FIPProgression_MaxExpandedNodes>
+  <FIPProgression_Infinite>Infinite</FIPProgression_Infinite>
+  <FIPProgression_AutoOpenMenuOnFinish>Auto-open menu on project completion</FIPProgression_AutoOpenMenuOnFinish>
+  <FIPProgression_ForbidVanillaMenu>Forbid access to vanilla research menu</FIPProgression_ForbidVanillaMenu>
+  <FIPProgression_HideUnlockedWithSection>Hide "Unlocked with another project" entries</FIPProgression_HideUnlockedWithSection>
+  <FIPProgression_MakeRecollapsedNodesRed>Make re-collapsed nodes red</FIPProgression_MakeRecollapsedNodesRed>
+  <FIPProgression_ExemptRecollapsedNodesFromAutoOpen>Exempt re-collapsed nodes from auto open</FIPProgression_ExemptRecollapsedNodesFromAutoOpen>
+  <FIPProgression_AdvancementTiedTo>Advancement tied to: {0}</FIPProgression_AdvancementTiedTo>
+  <FIPProgression_TabGeneral>General</FIPProgression_TabGeneral>
+  <FIPProgression_TabGraph>Graph</FIPProgression_TabGraph>
+  <FIPProgression_TabEmergence>Emergence</FIPProgression_TabEmergence>
+  <FIPProgression_TabInterface>Interface</FIPProgression_TabInterface>
+  <FIPProgression_ResetToDefault>Reset to default...</FIPProgression_ResetToDefault>
+  <FIPProgression_ResetThisTab>Reset {0} tab</FIPProgression_ResetThisTab>
+  <FIPProgression_ResetAll>Reset all settings</FIPProgression_ResetAll>
+  <FIPProgression_ResetAllConfirm>Reset every FIP - Progression setting back to its default value?</FIPProgression_ResetAllConfirm>
+  <FIPProgression_Foundations>Foundations</FIPProgression_Foundations>
+  <FIPProgression_EraCompletion>Era completion</FIPProgression_EraCompletion>
+  <FIPProgression_EraCompletionPercentage>Percentage of era research required: {0}</FIPProgression_EraCompletionPercentage>
+  <FIPProgression_StandardStudy>Standard study</FIPProgression_StandardStudy>
+  <FIPProgression_DarkStudy>Dark study</FIPProgression_DarkStudy>
+  <FIPProgression_GravStudy>Grav study</FIPProgression_GravStudy>
+  <FIPProgression_AdvanceTo>Advance to {0}</FIPProgression_AdvanceTo>
+  <FIPProgression_AdvancedTo>Advanced to {0}!</FIPProgression_AdvancedTo>
+  <FIPProgression_ProjectsUnlocked>{0} projects unlocked</FIPProgression_ProjectsUnlocked>
+  <FIPProgression_ColonyIsNowTech>Colony is now {0}</FIPProgression_ColonyIsNowTech>
+  <FIPProgression_Researching>Researching...</FIPProgression_Researching>
+  <FIPProgression_CurrentlyResearching>Currently researching: {0}</FIPProgression_CurrentlyResearching>
+  <FIPProgression_FoundationsComplete>{0}/{1} foundations complete</FIPProgression_FoundationsComplete>
+  <FIPProgression_NodeStateSummary>{0} ready, {1} snoozed, {2} locked</FIPProgression_NodeStateSummary>
+  <FIPProgression_ProjectsComplete>{0}/{1} projects complete</FIPProgression_ProjectsComplete>
+  <FIPProgression_RequiresDiscovery>This node requires discovery of something in the world.</FIPProgression_RequiresDiscovery>
+  <FIPProgression_Continue>Continue</FIPProgression_Continue>
+  <FIPProgression_Foundation>FOUNDATION</FIPProgression_Foundation>
+  <FIPProgression_Points>{0} points</FIPProgression_Points>
+  <FIPProgression_QueueFollowConfirm>Would you like to queue all future children of {0} that are discovered?</FIPProgression_QueueFollowConfirm>
+  <FIPProgression_QueueFollowStopped>No longer following {0}.</FIPProgression_QueueFollowStopped>
+  <FIPProgression_QueueTip>{0}\n{1}\n\nQueue position {2}.\n\nLeft-click: jump to this node\nCtrl-click: research this now\nRight-click: remove from queue</FIPProgression_QueueTip>
+  <FIPProgression_QueueStarted>Starting queued research: {0}</FIPProgression_QueueStarted>
+  <FIPProgression_QueueAlreadyFinished>{0} is already researched.</FIPProgression_QueueAlreadyFinished>
+  <FIPProgression_QueueAlreadyActive>{0} is already being researched.</FIPProgression_QueueAlreadyActive>
+  <FIPProgression_QueueNoAnomaly>Anomaly knowledge projects cannot be queued.</FIPProgression_QueueNoAnomaly>
+  <FIPProgression_AllEras>All</FIPProgression_AllEras>
+  <FIPProgression_CannotAccessEra>You cannot access these eras yet. Complete foundations and advance to reach these trees.</FIPProgression_CannotAccessEra>
+  <FIPProgression_ActiveBasicResearch>Active basic research: {0}</FIPProgression_ActiveBasicResearch>
+  <FIPProgression_ActiveAdvancedResearch>Active advanced research: {0}</FIPProgression_ActiveAdvancedResearch>
+  <FIPProgression_TogglePhysics>Toggle movement/physics</FIPProgression_TogglePhysics>
+  <FIPProgression_MovementOn>Movement: ON</FIPProgression_MovementOn>
+  <FIPProgression_MovementOff>Movement: OFF</FIPProgression_MovementOff>
+  <FIPProgression_EnableMovement>Enable movement and physics so the graph can rearrange itself again.</FIPProgression_EnableMovement>
+  <FIPProgression_DisableMovement>Freeze the graph at its current positions. Nodes can still be moved by hand.</FIPProgression_DisableMovement>
+  <FIPProgression_ReleaseNodes>Release nodes</FIPProgression_ReleaseNodes>
+  <FIPProgression_ReleaseNodesDesc>Release every manually positioned node and turn physics back on.</FIPProgression_ReleaseNodesDesc>
+  <FIPProgression_OpenSettings>Open mod settings</FIPProgression_OpenSettings>
+  <FIPProgression_OpenVanillaMenu>Open vanilla research menu</FIPProgression_OpenVanillaMenu>
+  <FIPProgression_ToggleAutoOpen>Toggle auto-open of collapsed nodes over time</FIPProgression_ToggleAutoOpen>
+  <FIPProgression_AccelerateSimulation>Temporarily accelerate simulation</FIPProgression_AccelerateSimulation>
+  <FIPProgression_SettlingLayout>Settling layout...</FIPProgression_SettlingLayout>
+  <FIPProgression_RevealAllNow>Reveal all now</FIPProgression_RevealAllNow>
+  <FIPProgression_RevealAllNothing>Nothing left to reveal.</FIPProgression_RevealAllNothing>
+  <FIPProgression_ToggleFullscreen>Toggle fullscreen mode</FIPProgression_ToggleFullscreen>
+  <FIPProgression_AutoOpenRate>Auto open rate: {0}</FIPProgression_AutoOpenRate>
+  <FIPProgression_RevealAllInGodMode>Reveal all nodes in God Mode</FIPProgression_RevealAllInGodMode>
+  <FIPProgression_RevealMysteryNodeOnHover>Show details when hovering unknown nodes</FIPProgression_RevealMysteryNodeOnHover>
+  <FIPProgression_EnableEmergence>Enable 'Emergence' advancing nodes</FIPProgression_EnableEmergence>
+  <FIPProgression_HideFinishedEmergenceNodes>Emergence nodes disappear after researched</FIPProgression_HideFinishedEmergenceNodes>
+  <FIPProgression_HideFinishedEmergenceNodesDesc>Once an emergence node is researched it is removed from the graph instead of sitting there completed.</FIPProgression_HideFinishedEmergenceNodesDesc>
+  <FIPProgression_EmergenceCostNeolithic>Emergence cost (Tribal):</FIPProgression_EmergenceCostNeolithic>
+  <FIPProgression_EmergenceCostMedieval>Emergence cost (Raider):</FIPProgression_EmergenceCostMedieval>
+  <FIPProgression_EmergenceCostIndustrial>Emergence cost (Settler):</FIPProgression_EmergenceCostIndustrial>
+  <FIPProgression_EmergenceCostSpacer>Emergence cost (Old World):</FIPProgression_EmergenceCostSpacer>
+  <FIPProgression_EmergenceCostUltra>Emergence cost (Pre-War):</FIPProgression_EmergenceCostUltra>
+  <FIPProgression_EmergenceCostArchotech>Emergence cost (Pre-War):</FIPProgression_EmergenceCostArchotech>
+  <FIPProgression_Emergence>EMERGENCE</FIPProgression_Emergence>
+  <FIPProgression_EmergenceDesc>Advance to the {0} era.</FIPProgression_EmergenceDesc>
+  <FIPProgression_RequiresAllFoundations>Requires all foundations to be completed.</FIPProgression_RequiresAllFoundations>
+  <FIPProgression_RequiresEraCompletion>Requires {0} of era projects to be completed.</FIPProgression_RequiresEraCompletion>
+  <FIPProgression_TutorialHintCollapse>Right-click to collapse nodes you are uninterested in.</FIPProgression_TutorialHintCollapse>
+  <FIPProgression_ResearchNowRequeued>Now researching {0}. {1} moved to the front of the queue.</FIPProgression_ResearchNowRequeued>
+  <FIPProgression_TutorialHintQueue>Shift-click to queue nodes for later.</FIPProgression_TutorialHintQueue>
+  <FIPProgression_HintFoundationDiscovered>Foundation discovered.</FIPProgression_HintFoundationDiscovered>
+  <FIPProgression_HintReadyToEmerge>Ready to emerge.</FIPProgression_HintReadyToEmerge>
+  <FIPProgression_EmergenceThreatWarning>Emerging into the next era will allow factions of one higher era above yours to begin seeing you as a threat. Be prepared for additional confrontation if you choose to advance forward now.</FIPProgression_EmergenceThreatWarning>
+  <FIPProgression_AnimalResearchTip>To obtain research in the Wastelander age, select a project then perform a tribal gathering at a campfire.</FIPProgression_AnimalResearchTip>
+  <FIPProgression_RepublicResearchTip>This project has a significantly increased cost due to it being proprietary technology. An easier method of learning this technology would be visiting the republics in person on the world map.</FIPProgression_RepublicResearchTip>
+  <FIPProgression_CurrentAge>Current age: {0}</FIPProgression_CurrentAge>
+  <FIPProgression_AgeWastelander>Wastelander</FIPProgression_AgeWastelander>
+  <FIPProgression_AgeTribal>Tribal</FIPProgression_AgeTribal>
+  <FIPProgression_AgeRaider>Raider</FIPProgression_AgeRaider>
+  <FIPProgression_AgeSettler>Settler</FIPProgression_AgeSettler>
+  <FIPProgression_AgeOldWorld>Old World</FIPProgression_AgeOldWorld>
+  <FIPProgression_AgePreWar>Pre-War</FIPProgression_AgePreWar>
+  <FIPProgression_TabDiscovery>Discovery</FIPProgression_TabDiscovery>
+  <FIPProgression_Discovery_Description>FIP Progression records newly encountered things, creatures, xenotypes, and factions and shows their descriptions. This system never locks research or recipes.</FIPProgression_Discovery_Description>
+  <FIPProgression_Discovery_Enable>Enable FIP discoveries</FIPProgression_Discovery_Enable>
+  <FIPProgression_Discovery_ForThings>Enable discoveries for things</FIPProgression_Discovery_ForThings>
+  <FIPProgression_Discovery_ForPawns>Enable discoveries for pawns</FIPProgression_Discovery_ForPawns>
+  <FIPProgression_Discovery_ExcludeStartingScenario>Mark everything from the starting scenario as already discovered</FIPProgression_Discovery_ExcludeStartingScenario>
+  <FIPProgression_Discovery_ExcludeStartingXenotypes>Mark starting pawn xenotypes as already discovered</FIPProgression_Discovery_ExcludeStartingXenotypes>
+  <FIPProgression_Discovery_ExcludeStartingAnimals>Mark starting colony animals as already discovered</FIPProgression_Discovery_ExcludeStartingAnimals>
+  <FIPProgression_Discovery_PauseAfterClose>Pause the game after closing a discovery popup</FIPProgression_Discovery_PauseAfterClose>
+  <FIPProgression_Discovery_MuteDaysOff>Mute discoveries for the first days: Off</FIPProgression_Discovery_MuteDaysOff>
+  <FIPProgression_Discovery_MuteDaysOn>Mute discoveries for the first days: {0} days</FIPProgression_Discovery_MuteDaysOn>
+  <FIPProgression_Discovery_CancelSnoozeOff>Cancel current discovery snooze: none active</FIPProgression_Discovery_CancelSnoozeOff>
+  <FIPProgression_Discovery_CancelSnoozeOn>Cancel current discovery snooze</FIPProgression_Discovery_CancelSnoozeOn>
+  <FIPProgression_Discovery_ResetSave>Reset FIP discoveries in this save</FIPProgression_Discovery_ResetSave>
+  <FIPProgression_Discovery_ResetConfirm>Reset every FIP discovery recorded in this save?</FIPProgression_Discovery_ResetConfirm>
+  <FIPProgression_Discovery_Title>FIP Progression discovery:</FIPProgression_Discovery_Title>
+  <FIPProgression_Discovery_GotIt>Got it</FIPProgression_Discovery_GotIt>
+  <FIPProgression_Discovery_ViewGenes>View genes</FIPProgression_Discovery_ViewGenes>
+  <FIPProgression_Discovery_SnoozeTooltip>Snooze FIP discovery popups</FIPProgression_Discovery_SnoozeTooltip>
+  <FIPProgression_Discovery_SnoozeHalfDay>Half a day</FIPProgression_Discovery_SnoozeHalfDay>
+  <FIPProgression_Discovery_SnoozeOneDay>One day</FIPProgression_Discovery_SnoozeOneDay>
+  <FIPProgression_Discovery_SnoozeTwoDays>Two days</FIPProgression_Discovery_SnoozeTwoDays>
+  <FIPProgression_Discovery_SnoozeFiveDays>Five days</FIPProgression_Discovery_SnoozeFiveDays>
+  <FIPProgression_Discovery_SnoozeQuadrum>A quadrum</FIPProgression_Discovery_SnoozeQuadrum>
+  <FIPProgression_Discovery_SnoozeYear>A year</FIPProgression_Discovery_SnoozeYear>
+</LanguageData>

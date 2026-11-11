@@ -5,6 +5,9 @@
     <defName>HHTools_WeaponSchematics</defName>
     <label>weapon schematics</label>
     <description>Detailed weapon manufacturing plans stolen from a rival gun-running outfit. They are marked as property of the family that issued the mission.</description>
+    <thingCategories>
+      <li>ItemsMisc</li>
+    </thingCategories>
     <graphicData>
       <texPath>Things/Item/Book/Schematic/Schematic</texPath>
       <graphicClass>Graphic_Single</graphicClass>
@@ -23,6 +26,9 @@
     <defName>HHTools_CaravanCargo</defName>
     <label>marked caravan cargo</label>
     <description>A sealed cargo crate bearing the marks of the caravan company that issued the mission.</description>
+    <thingCategories>
+      <li>ItemsMisc</li>
+    </thingCategories>
     <graphicData>
       <texPath>Things/Building/Ruins/CrateSmall</texPath>
       <graphicClass>Graphic_Single</graphicClass>
@@ -42,6 +48,9 @@
     <defName>HHTools_AlcoholShipment</defName>
     <label>marked liquor shipment</label>
     <description>A carefully packed shipment of pre-war and wasteland liquor marked for delivery to the family saloon.</description>
+    <thingCategories>
+      <li>ItemsMisc</li>
+    </thingCategories>
     <graphicData>
       <texPath>Things/Item/Drug/Beer</texPath>
       <graphicClass>Graphic_StackCount</graphicClass>

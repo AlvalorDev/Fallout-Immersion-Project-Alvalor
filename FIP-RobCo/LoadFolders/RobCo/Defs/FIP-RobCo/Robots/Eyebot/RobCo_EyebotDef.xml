@@ -4,6 +4,7 @@
 	<ThingDef Name="RobCo_EyebotBase" ParentName="BaseMechanoid" Abstract="True">
 		<statBases>
 			<MarketValue>900</MarketValue>
+			<Mass>21.4286</Mass>
 			<MoveSpeed>5.0</MoveSpeed>
 			<ArmorRating_Blunt>0.10</ArmorRating_Blunt>
 			<ArmorRating_Sharp>0.20</ArmorRating_Sharp>
@@ -155,6 +156,9 @@
 		<defName>RobCo_EyebotDuraframe</defName>
 		<label>Eyebot duraframe</label>
 		<description>An enhanced Eyebot built on the experimental Duraframe chassis. It features reinforced internal components for greater durability than a standard unit and carries a more powerful energy weapon. The most documented Duraframe unit, designated ED-E, was fitted with a Tesla cannon and carried sensitive Enclave research data across the wasteland for decades before being recovered.</description>
+		<statBases>
+			<Mass>28.5714</Mass>
+		</statBases>
 		<comps>
 			<li Class="FIP.RobCo.CompProperties_NonHostilePawnAura">
 				<radius>12</radius>

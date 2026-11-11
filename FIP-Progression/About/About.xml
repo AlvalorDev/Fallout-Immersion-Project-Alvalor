@@ -1,0 +1,40 @@
+﻿<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<ModMetaData>
+  <name>FIP - Progression</name>
+  <author>Feil</author>
+  <packageId>FIP.Progression</packageId>
+  <description>Fallout Immersion Project technology progression and discovery. Includes the complete production research tree, grouped unlocks, staged agriculture and seed discovery, Fallout era progression, research UI, and optional Interaction Bubbles reskin. Technology-level advancement integrates with Vanilla Factions Expanded - Tribals. Preserves existing research IDs and save components.</description>
+  <supportedVersions>
+    <li>1.6</li>
+    <li>1.7</li>
+  </supportedVersions>
+  <modDependencies>
+    <li>
+      <packageId>brrainz.harmony</packageId>
+      <displayName>Harmony</displayName>
+      <steamWorkshopUrl>steam://url/CommunityFilePage/2009463077</steamWorkshopUrl>
+      <downloadUrl>https://github.com/pardeike/HarmonyRimWorld/releases/latest</downloadUrl>
+    </li>
+    <li>
+      <packageId>oskarpotocki.vfe.tribals</packageId>
+      <displayName>Vanilla Factions Expanded - Tribals</displayName>
+      <steamWorkshopUrl>steam://url/CommunityFilePage/3079786283</steamWorkshopUrl>
+    </li>
+  </modDependencies>
+  <loadAfter>
+    <li>Ludeon.RimWorld</li>
+    <li>Ludeon.RimWorld.Royalty</li>
+    <li>Ludeon.RimWorld.Ideology</li>
+    <li>Ludeon.RimWorld.Biotech</li>
+    <li>Ludeon.RimWorld.Anomaly</li>
+    <li>Ludeon.RimWorld.Odyssey</li>
+    <li>brrainz.harmony</li>
+    <li>oskarpotocki.vfe.tribals</li>
+    <li>oskarpotocki.vfe.classical</li>
+    <li>ferny.progressionkitchen</li>
+    <li>ferny.progressionattire</li>
+    <li>Dubwise.DubsBadHygiene</li>
+    <li>ferny.progressionwarrants</li>
+    <li>Jaxe.Bubbles</li>
+  </loadAfter>
+</ModMetaData>

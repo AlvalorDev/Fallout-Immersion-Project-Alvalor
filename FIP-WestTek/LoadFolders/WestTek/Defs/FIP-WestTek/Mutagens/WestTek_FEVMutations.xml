@@ -36,60 +36,15 @@
     </products>
   </RecipeDef>
 
-<!--Tier 1 Procedure-->
-  
-
-  <!--Tier 2 Procedure-->
-  
-
-  <!--Tier 3 Procedure-->
-  
-
-    <!--Tier 1 Effect-->
-  <HediffDef>
-    <defName>WestTek_FEVMutationPending_1</defName>
-    <label>unstable FEV exposure</label>
-    <description>An unrefined FEV dosage is tearing through this subject's body in violent, uneven waves. Their metabolism surges, tissues misfire, and the mind slips toward paranoia and collapse while the mutation struggles to take hold.</description>
-    <isBad>true</isBad>
-    <stages>
-      <li>
-        <mentalBreakMtbDays>12</mentalBreakMtbDays>
-      </li>
-    </stages>
-  </HediffDef>
-
-  <!--Tier 2 Effect-->
-  <HediffDef>
-    <defName>WestTek_FEVMutationPending_2</defName>
-    <label>refined FEV exposure</label>
-    <description>A refined FEV strain is restructuring this subject with far more control, but the process is still brutal. Violent mood swings, intrusive aggression, and bouts of instability are common until the body either stabilizes or fails.</description>
-    <isBad>true</isBad>
-    <stages>
-      <li>
-        <mentalBreakMtbDays>8</mentalBreakMtbDays>
-      </li>
-    </stages>
-  </HediffDef>
-
-  <!--Tier 3 Effect-->
-  <HediffDef>
-    <defName>WestTek_FEVMutationPending_3</defName>
-    <label>isolated FEV exposure</label>
-    <description>An isolated FEV culture is remaking this subject at the deepest biological level. The transformation is faster and cleaner than lesser strains, but the nervous system remains under immense pressure until the final mutation locks into place.</description>
-    <isBad>true</isBad>
-    <stages>
-      <li>
-        <mentalBreakMtbDays>4</mentalBreakMtbDays>
-      </li>
-    </stages>
-  </HediffDef>
-
   <ThingDef>
   <defName>WestTek_UnrefinedFaunaMutagen</defName>
   <label>unrefined fauna mutagen</label>
   <description>An unstable FEV-derived fauna mutagen. Can be used on a living raccoon to force a S'Lanter transformation.</description>
   <thingClass>ThingWithComps</thingClass>
   <category>Item</category>
+  <thingCategories>
+    <li>Drugs</li>
+  </thingCategories>
   <resourceReadoutPriority>Middle</resourceReadoutPriority>
   <stackLimit>10</stackLimit>
   <useHitPoints>false</useHitPoints>
@@ -125,6 +80,9 @@
   <description>A forced mutation mutagen for S'Lanter subjects. Adds the Skinwalker mutation and unlocks controlled transformation.</description>
   <thingClass>ThingWithComps</thingClass>
   <category>Item</category>
+  <thingCategories>
+    <li>Drugs</li>
+  </thingCategories>
   <stackLimit>10</stackLimit>
   <useHitPoints>false</useHitPoints>
   <selectable>true</selectable>
@@ -159,6 +117,9 @@
   <description>A forced domestication mutagen for S'Lanter subjects. Stabilizes the subject into a S'Nuffy fauna line unless they already carry the Skinwalker mutation.</description>
   <thingClass>ThingWithComps</thingClass>
   <category>Item</category>
+  <thingCategories>
+    <li>Drugs</li>
+  </thingCategories>
   <stackLimit>10</stackLimit>
   <useHitPoints>false</useHitPoints>
   <selectable>true</selectable>
@@ -193,6 +154,9 @@
   <description>A refined canine mutagen for S'Nuffy fauna subjects.</description>
   <thingClass>ThingWithComps</thingClass>
   <category>Item</category>
+  <thingCategories>
+    <li>Drugs</li>
+  </thingCategories>
   <stackLimit>10</stackLimit>
   <useHitPoints>false</useHitPoints>
   <selectable>true</selectable>
@@ -236,6 +200,9 @@
   <description>A refined feline mutagen for S'Nuffy fauna subjects.</description>
   <thingClass>ThingWithComps</thingClass>
   <category>Item</category>
+  <thingCategories>
+    <li>Drugs</li>
+  </thingCategories>
   <stackLimit>10</stackLimit>
   <useHitPoints>false</useHitPoints>
   <selectable>true</selectable>
@@ -279,6 +246,9 @@
   <description>A refined leporine mutagen for S'Nuffy fauna subjects.</description>
   <thingClass>ThingWithComps</thingClass>
   <category>Item</category>
+  <thingCategories>
+    <li>Drugs</li>
+  </thingCategories>
   <stackLimit>10</stackLimit>
   <useHitPoints>false</useHitPoints>
   <selectable>true</selectable>
@@ -322,6 +292,9 @@
   <description>A refined procyonine scavenger mutagen for S'Nuffy fauna subjects.</description>
   <thingClass>ThingWithComps</thingClass>
   <category>Item</category>
+  <thingCategories>
+    <li>Drugs</li>
+  </thingCategories>
   <stackLimit>10</stackLimit>
   <useHitPoints>false</useHitPoints>
   <selectable>true</selectable>
@@ -365,6 +338,9 @@
   <description>A forced pollination mutagen. Compatible human subjects become Spore Carriers.</description>
   <thingClass>ThingWithComps</thingClass>
   <category>Item</category>
+  <thingCategories>
+    <li>Drugs</li>
+  </thingCategories>
   <stackLimit>10</stackLimit>
   <useHitPoints>false</useHitPoints>
   <selectable>true</selectable>
@@ -400,6 +376,9 @@
   <description>A forced cultivation mutagen. Compatible human subjects stabilize into a Numen flora strain, or into an Overgrown strain if enough flora implants are present.</description>
   <thingClass>ThingWithComps</thingClass>
   <category>Item</category>
+  <thingCategories>
+    <li>Drugs</li>
+  </thingCategories>
   <stackLimit>10</stackLimit>
   <useHitPoints>false</useHitPoints>
   <selectable>true</selectable>

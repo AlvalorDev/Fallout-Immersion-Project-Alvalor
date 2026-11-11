@@ -1,22 +1,26 @@
-# Generated local build outputs
+# Publish installed FIP packages and their standalone translation packs.
+/*
+!/.gitignore
+!/FIP-*/
+!/Translations/
+
+# Local prototypes and references.
+/FIP-Curses B Gone/
+/FIP-Progression References/
+/FIP-Research-Listen-TXT/
+
+# Generated build products, caches and audit output.
 **/bin/
 **/obj/
 **/__pycache__/
+**/Documentation/ProductionAudit/
+Assets.zip
+Assets.zip.*
+Permanent-Bonuses-Roundtrip.xml
 *.pyc
 *.pyo
 *.bak
+*.pdb
+*.tmp
 Thumbs.db
 .DS_Store
-
-# Local integration-test data
-.scratch/
-
-# Superseded/local Vintage Story packages
-/feilsfaunafixes.zip
-/feilsfaunafixes/dist/feilsfaunafixes_1.0.0.zip
-/feilsfaunafixes/dist/feilsfaunafixes_1.0.1.zip
-/feilsfaunafixes/dist/feilsfaunafixes_1.0.2.zip
-
-# Generated shape-validator runtime dependencies
-/feilsfaunafixes/tools/*.dll
-/feilsfaunafixes/tools/ShapeAnimationValidator.runtimeconfig.json

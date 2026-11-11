@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <VRecyclingE_SplitStabilizedAlloypack.description>Turns 1 stabilized alloypack into 1 Polymer, 1 Gold and 2 Steel.</VRecyclingE_SplitStabilizedAlloypack.description>
+  <VFEFactory_AlloyPlasteel.label>Alloy Polymer from steel, chemfuel and gold</VFEFactory_AlloyPlasteel.label>
+  <VFEFactory_AlloyPlasteel.description>Use high heat and pressure to alloy steel, chemfuel, and gold into pure Polymer.</VFEFactory_AlloyPlasteel.description>
+</LanguageData>

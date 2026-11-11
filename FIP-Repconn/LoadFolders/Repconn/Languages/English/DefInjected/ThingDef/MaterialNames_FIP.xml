@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <Vacstone.label>Moonstone</Vacstone.label>
+  <SmoothedVacstone.label>smoothed Moonstone</SmoothedVacstone.label>
+  <ChunkVacstone.label>Moonstone chunk</ChunkVacstone.label>
+  <BlocksVacstone.label>Moonstone blocks</BlocksVacstone.label>
+  <BlocksVacstone.description>Blocks of compacted Moonstone rock harvested from asteroids.</BlocksVacstone.description>
+  <VGE_Compressed_Vacstone.label>compressed Moonstone</VGE_Compressed_Vacstone.label>
+  <VGE_Compressed_Steel.description>Ancient structural mass fused into a single, ultra-dense Moonstone-steel deposit. Found only in deep space.</VGE_Compressed_Steel.description>
+  <VGE_Compressed_Jade.description>Jade-bearing Moonstone compacted into a rigid, fine-grained mass. Found only in deep space.</VGE_Compressed_Jade.description>
+  <VGE_SpacerBox_Gravlite.label>spacer Saturnite box</VGE_SpacerBox_Gravlite.label>
+  <VGE_SpacerBox_Gravlite.description>A spacer logistical box filled with Saturnite chunks. While most of it seems like Saturnite waste, some chunks appear intact.</VGE_SpacerBox_Gravlite.description>
+  <VGE_TwistedGravlite.label>twisted Saturnite</VGE_TwistedGravlite.label>
+  <VGE_TwistedGravlite.description>A section of warped and shattered Saturnite paneling, barely recognizable after enduring intense orbital conditions. Can be salvaged for Saturnite.</VGE_TwistedGravlite.description>
+  <VFEPD_VGE_GiantThruster.description>A massive, reinforced astrofuel thruster built with advanced alloys and ultra-dense Moonstone plating. It massively increases the range and maximum size of the gravship. Thrusters require an unobstructed area free of large buildings and gravship substructure.  Requires Moonstone blocks, which can be obtained from orbital asteroids.  A gravship can support up to four giant thrusters.</VFEPD_VGE_GiantThruster.description>
+  <VFEPD_ShipChunk_Mech.description>A chunk of mechanoid spacecraft made of steel and Saturnite. It seems to have been torn off either by uncontrolled re-entry forces or some kind of weapon.</VFEPD_ShipChunk_Mech.description>
+  <CO_TwinThruster.description>An advanced twin astrofuel thruster with a heat-resistant Moonstone liner. It significantly increases the operational range of a Hellion. Thrusters require an unobstructed exhaust area free of large buildings and Hellion deck plating. Requires Moonstone blocks, which can be obtained from orbital asteroids. A Hellion can support up to two twin thrusters.</CO_TwinThruster.description>
+  <VFEM2_CobblestoneWall_ChunkVacstone.label>cobblestone wall (Moonstone chunk)</VFEM2_CobblestoneWall_ChunkVacstone.label>
+  <Frame_LargeThruster.description>An advanced VTOL thruster with a heat-resistant Moonstone liner. It greatly increases the Hellion&apos;s operational range. Thrusters require an unobstructed exhaust area free of large buildings and Hellion deck plating. Requires Moonstone blocks, which can be obtained from orbital asteroids. One Hellion can support up to six heavy VTOL thrusters.</Frame_LargeThruster.description>
+  <Frame_VGE_EnemyLargeThruster.description>An advanced astrofuel thruster with a heat-resistant Moonstone liner. It greatly increases the range and maximum size of the Hellion.  This particular device is owned by the enemy and cannot be decrypted or unlocked. It can still be deconstructed to yield valuable resources.</Frame_VGE_EnemyLargeThruster.description>
+  <Frame_VGE_EnemyGiantThruster.description>A massive reinforced astrofuel thruster built with advanced alloys and ultra-dense Moonstone plating. It massively increases the range and maximum size of the Hellion.  This particular device is owned by the enemy and cannot be decrypted or unlocked. It can still be deconstructed to yield valuable resources.</Frame_VGE_EnemyGiantThruster.description>
+  <Frame_VGE_MechanoidHullPlatform.description>A dense structural block used to form US Automated Aerospace Defense orbital batteries. Its Saturnite alloys make it impervious to conventional damage.</Frame_VGE_MechanoidHullPlatform.description>
+  <Frame_VGE_MechanoidStabilizer.description>A compact astrofuel thruster used to maneuver an automated orbital defense battery. Its mechanically precise construction and thick Moonstone lining withstand extreme heat and stress. While unusable by a human Hellion, destroying one yields a small supply of Moonstone blocks.</Frame_VGE_MechanoidStabilizer.description>
+  <Frame_VGE_MechanoidSolarPanel.description>A dense grid of hexagonal Saturnite solar panels that supplies power to a US Automated Aerospace Defense installation.</Frame_VGE_MechanoidSolarPanel.description>
+  <Blueprint_VGE_SpacerBox_Gravlite.label>spacer Saturnite box (blueprint)</Blueprint_VGE_SpacerBox_Gravlite.label>
+  <Frame_VGE_SpacerBox_Gravlite.label>spacer Saturnite box (building)</Frame_VGE_SpacerBox_Gravlite.label>
+  <Frame_VGE_SpacerBox_Gravlite.description>A spacer logistical box filled with Saturnite chunks. While most of it seems like Saturnite waste, some chunks appear intact.</Frame_VGE_SpacerBox_Gravlite.description>
+  <Blueprint_VGE_TwistedGravlite.label>twisted Saturnite (blueprint)</Blueprint_VGE_TwistedGravlite.label>
+  <Frame_VGE_TwistedGravlite.label>twisted Saturnite (building)</Frame_VGE_TwistedGravlite.label>
+  <Frame_VGE_TwistedGravlite.description>A section of warped and shattered Saturnite paneling, barely recognizable after enduring intense orbital conditions. Can be salvaged for Saturnite.</Frame_VGE_TwistedGravlite.description>
+  <Frame_VGE_LargeElectricThruster.description>An advanced electric thruster with a heat-resistant Moonstone liner. It must be fully charged before use. Unlike astrofuel thrusters, electric thrusters do not increase maximum deck size, but their low energy footprint reduces the visibility generated during travel. Thrusters require an unobstructed area free of large buildings and Hellion deck plating.  Requires Moonstone blocks, which can be obtained from orbital asteroids.  A Hellion can support up to six large thrusters.</Frame_VGE_LargeElectricThruster.description>
+  <Frame_VGE_GiantElectricThruster.description>A massive reinforced electric thruster built with advanced alloys and ultra-dense Moonstone plating. It must be fully charged before use. Unlike astrofuel thrusters, electric thrusters do not increase maximum deck size, but their low energy footprint reduces the visibility generated during travel. Thrusters require an unobstructed area free of large buildings and Hellion deck plating.  Requires Moonstone blocks, which can be obtained from orbital asteroids.  A Hellion can support up to four giant thrusters.</Frame_VGE_GiantElectricThruster.description>
+  <Frame_CO_TwinThruster.description>An advanced twin astrofuel thruster with a heat-resistant Moonstone liner. It significantly increases the operational range of a Hellion. Thrusters require an unobstructed exhaust area free of large buildings and Hellion deck plating. Requires Moonstone blocks, which can be obtained from orbital asteroids. A Hellion can support up to two twin thrusters.</Frame_CO_TwinThruster.description>
+  <Blueprint_VFEM2_CobblestoneWall_ChunkVacstone.label>cobblestone wall (Moonstone chunk) (blueprint)</Blueprint_VFEM2_CobblestoneWall_ChunkVacstone.label>
+  <Frame_VFEM2_CobblestoneWall_ChunkVacstone.label>cobblestone wall (Moonstone chunk) (building)</Frame_VFEM2_CobblestoneWall_ChunkVacstone.label>
+  <Blueprint_FineTileVacstone.label>fine Moonstone tile (blueprint)</Blueprint_FineTileVacstone.label>
+  <Frame_FineTileVacstone.label>fine Moonstone tile (building)</Frame_FineTileVacstone.label>
+  <Blueprint_Tile_MorbidVacstone.label>morbid Moonstone tile (blueprint)</Blueprint_Tile_MorbidVacstone.label>
+  <Frame_Tile_MorbidVacstone.label>morbid Moonstone tile (building)</Frame_Tile_MorbidVacstone.label>
+  <Blueprint_Tile_SpikecoreVacstone.label>Moonstone spikecore tile (blueprint)</Blueprint_Tile_SpikecoreVacstone.label>
+  <Frame_Tile_SpikecoreVacstone.label>Moonstone spikecore tile (building)</Frame_Tile_SpikecoreVacstone.label>
+  <Blueprint_Tile_TotemicVacstone.label>totemic Moonstone tile (blueprint)</Blueprint_Tile_TotemicVacstone.label>
+  <Frame_Tile_TotemicVacstone.label>totemic Moonstone tile (building)</Frame_Tile_TotemicVacstone.label>
+  <Blueprint_TileVacstone.label>Moonstone tile (blueprint)</Blueprint_TileVacstone.label>
+  <Frame_TileVacstone.label>Moonstone tile (building)</Frame_TileVacstone.label>
+  <Blueprint_FlagstoneVacstone.label>Moonstone flagstone (blueprint)</Blueprint_FlagstoneVacstone.label>
+  <Frame_FlagstoneVacstone.label>Moonstone flagstone (building)</Frame_FlagstoneVacstone.label>
+</LanguageData>

@@ -9,6 +9,7 @@
     <li>1.7</li>
   </supportedVersions>
   <modDependencies>
+    <li><packageId>brrainz.harmony</packageId><displayName>Harmony</displayName></li>
     <li>
       <packageId>Ludeon.RimWorld.Royalty</packageId>
       <displayName>Royalty</displayName>

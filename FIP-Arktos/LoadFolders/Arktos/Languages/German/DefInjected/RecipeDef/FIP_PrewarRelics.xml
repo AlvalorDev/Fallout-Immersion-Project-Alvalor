@@ -1,0 +1,9 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <FIP_MakeConcreteFromRubble.label>Betonziegel herstellen</FIP_MakeConcreteFromRubble.label>
+  <FIP_MakeConcreteFromRubble.description>Einen Bauschutthaufen wie beim gewöhnlichen Steinmetzen zu 20 Betonziegeln verarbeiten. Gelegentlich werden zusätzlich etwas Holz oder Stahl oder ein Giftmüllpaket geborgen. Der Haufen wird dabei verbraucht.</FIP_MakeConcreteFromRubble.description>
+  <FIP_MakeConcreteFromRubble.jobString>Stellt Betonziegel her.</FIP_MakeConcreteFromRubble.jobString>
+  <FIP_SearchPileOfRubble.label>Bauschutt nach Fundstücken durchsuchen</FIP_SearchPileOfRubble.label>
+  <FIP_SearchPileOfRubble.description>Einen Bauschutthaufen nach einem zufälligen Vorkriegsfund durchsuchen. Manchmal werden nur Giftmüll oder gar nichts gefunden. Keine Betonziegel, kein Holz und kein Stahl. Der Haufen wird dabei verbraucht.</FIP_SearchPileOfRubble.description>
+  <FIP_SearchPileOfRubble.jobString>Durchsucht Bauschutt nach Fundstücken.</FIP_SearchPileOfRubble.jobString>
+</LanguageData>

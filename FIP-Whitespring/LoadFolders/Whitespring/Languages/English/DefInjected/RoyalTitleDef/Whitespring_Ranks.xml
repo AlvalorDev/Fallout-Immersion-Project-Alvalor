@@ -7,7 +7,7 @@
   <Consul.description>Attorney General is a top-level legal and strategic advisor, responsible for interpreting Enclave law, overseeing military justice, and advising on matters of policy and command. This rank is reserved for the most trusted officers.</Consul.description>
   <Consul.label>attorney general</Consul.label>
   <Count.description>General is a high command rank in the Enclave, overseeing multiple regiments and directing major campaigns. Generals are responsible for strategic planning and the overall success of Enclave operations in Appalachia.</Count.description>
-  <Count.label>general</Count.label>
+  <Count.label>brigadier general</Count.label>
   <Duke.description>Secretary is a senior administrative rank, coordinating logistics, intelligence, and support services for the Enclave's military branches. Secretaries ensure the smooth operation of all divisions and facilitate communication with high command.</Duke.description>
   <Duke.label>secretary</Duke.label>
   <Emperor.description>President is the supreme commander of the Enclave, holding ultimate authority over all divisions, personnel, and operations. The President embodies the ideals of the pre-War United States and leads the Enclave in its mission to restore order and civilization.</Emperor.description>

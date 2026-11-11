@@ -3,13 +3,13 @@
   <VGE_MechanoidGravTether.label>defense-platform engine</VGE_MechanoidGravTether.label>
   <VGE_MechanoidGravTether.description>The central engine of a US Automated Aerospace Defense orbital battery. Built for unending autonomous operation, it generates the lift and stabilization fields needed to keep the sprawling installation in orbit. The assembly is incompatible with a human Hellion, but destroying it yields a valuable reactor core.</VGE_MechanoidGravTether.description>
   <VGE_MechanoidHullPlatform.label>defense-platform hull</VGE_MechanoidHullPlatform.label>
-  <VGE_MechanoidHullPlatform.description>A dense structural block used to form US Automated Aerospace Defense orbital batteries. Its gravlite alloys make it impervious to conventional damage.</VGE_MechanoidHullPlatform.description>
+  <VGE_MechanoidHullPlatform.description>A dense structural block used to form US Automated Aerospace Defense orbital batteries. Its Saturnite alloys make it impervious to conventional damage.</VGE_MechanoidHullPlatform.description>
   <VGE_MechanoidStabilizer.label>defense-platform stabilizer</VGE_MechanoidStabilizer.label>
-  <VGE_MechanoidStabilizer.description>A compact astrofuel thruster used to maneuver an automated orbital defense battery. Its mechanically precise construction and thick vacstone lining withstand extreme heat and stress. While unusable by a human Hellion, destroying one yields a small supply of vacstone blocks.</VGE_MechanoidStabilizer.description>
+  <VGE_MechanoidStabilizer.description>A compact astrofuel thruster used to maneuver an automated orbital defense battery. Its mechanically precise construction and thick Moonstone lining withstand extreme heat and stress. While unusable by a human Hellion, destroying one yields a small supply of Moonstone blocks.</VGE_MechanoidStabilizer.description>
   <VGE_MechanoidHeatsink.label>defense-platform heatsink</VGE_MechanoidHeatsink.label>
   <VGE_MechanoidHeatsink.description>A skeletal thermal regulator built into a US defense platform. It absorbs waste heat from the battery's systems and converts a fraction into operational power, preventing engine overheating.</VGE_MechanoidHeatsink.description>
   <VGE_MechanoidSolarPanel.label>defense-platform solar panel</VGE_MechanoidSolarPanel.label>
-  <VGE_MechanoidSolarPanel.description>A dense grid of hexagonal gravlite solar panels that supplies power to a US Automated Aerospace Defense installation.</VGE_MechanoidSolarPanel.description>
+  <VGE_MechanoidSolarPanel.description>A dense grid of hexagonal Saturnite solar panels that supplies power to a US Automated Aerospace Defense installation.</VGE_MechanoidSolarPanel.description>
   <VGE_MechanoidTargetingRelay.label>defense targeting relay</VGE_MechanoidTargetingRelay.label>
   <VGE_MechanoidTargetingRelay.description>A military relay that transmits precise targeting parameters to nearby automated artillery pieces, dramatically improving their accuracy.</VGE_MechanoidTargetingRelay.description>
   <VGE_MechanoidArtilleryLoader.label>defense artillery loader</VGE_MechanoidArtilleryLoader.label>

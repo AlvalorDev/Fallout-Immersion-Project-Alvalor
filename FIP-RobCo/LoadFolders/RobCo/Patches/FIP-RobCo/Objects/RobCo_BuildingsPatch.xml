@@ -103,6 +103,7 @@
     <xpath>/Defs/ThingDef[defName="LargeMechGestator"]/recipes</xpath>
     <value>
       <li>RobCo_Assaultron_Recipe</li>
+      <li>RobCo_AssaultronDominator_Recipe</li>
       <li>RobCo_Robobrain_Recipe</li>
       <li>RobCo_Cyberdog_Recipe</li>
       <li>RobCo_Gen1Synth_Recipe</li>
@@ -114,10 +115,5 @@
       <li>RobCo_SentrybotPestcontrol_Recipe</li>
       <li>RobCo_SentrybotAnnihilator_Recipe</li>
     </value>
-  </Operation>
-  <!-- Boss Callers -->
-  <Operation Class="FIP.RobCo.PatchOperationRemoveUnlessRestoreMechanoids">
-    <success>Always</success>
-    <xpath>/Defs/ThingDef[(defName="BurnoutMechlinkBooster" or defName="MechbandDish")]/designationCategory</xpath>
   </Operation>
 </Patch>

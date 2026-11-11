@@ -1,0 +1,671 @@
+<Patch>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/*/ingredients/li/filter/thingDefs/li[text()='RawAgave']</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/*/ingredients/li/filter/thingDefs/li[text()='RawAgave']</xpath>
+      <value>
+        <li>FCP_Raw_Nevada_Agave</li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/*/fixedIngredientFilter/thingDefs/li[text()='RawAgave']</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/*/fixedIngredientFilter/thingDefs/li[text()='RawAgave']</xpath>
+      <value>
+        <li>FCP_Raw_Nevada_Agave</li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/*/defaultIngredientFilter/thingDefs/li[text()='RawAgave']</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/*/defaultIngredientFilter/thingDefs/li[text()='RawAgave']</xpath>
+      <value>
+        <li>FCP_Raw_Nevada_Agave</li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/*/ingredients/li/thing[text()='RawAgave']</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/*/ingredients/li/thing[text()='RawAgave']</xpath>
+      <value>
+        <thing>FCP_Raw_Nevada_Agave</thing>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/*/ingredients/li/filter/thingDefs/li[text()='VCE_RawSpices']</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/*/ingredients/li/filter/thingDefs/li[text()='VCE_RawSpices']</xpath>
+      <value>
+        <li>FCP_Raw_Jalapeno</li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/*/fixedIngredientFilter/thingDefs/li[text()='VCE_RawSpices']</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/*/fixedIngredientFilter/thingDefs/li[text()='VCE_RawSpices']</xpath>
+      <value>
+        <li>FCP_Raw_Jalapeno</li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/*/defaultIngredientFilter/thingDefs/li[text()='VCE_RawSpices']</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/*/defaultIngredientFilter/thingDefs/li[text()='VCE_RawSpices']</xpath>
+      <value>
+        <li>FCP_Raw_Jalapeno</li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/*/ingredients/li/thing[text()='VCE_RawSpices']</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/*/ingredients/li/thing[text()='VCE_RawSpices']</xpath>
+      <value>
+        <thing>FCP_Raw_Jalapeno</thing>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/*/ingredients/li/filter/thingDefs/li[text()='VFEM2_AlocasiaLeaves']</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/*/ingredients/li/filter/thingDefs/li[text()='VFEM2_AlocasiaLeaves']</xpath>
+      <value>
+        <li>FCP_Raw_Mutated_Fern</li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/*/fixedIngredientFilter/thingDefs/li[text()='VFEM2_AlocasiaLeaves']</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/*/fixedIngredientFilter/thingDefs/li[text()='VFEM2_AlocasiaLeaves']</xpath>
+      <value>
+        <li>FCP_Raw_Mutated_Fern</li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/*/defaultIngredientFilter/thingDefs/li[text()='VFEM2_AlocasiaLeaves']</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/*/defaultIngredientFilter/thingDefs/li[text()='VFEM2_AlocasiaLeaves']</xpath>
+      <value>
+        <li>FCP_Raw_Mutated_Fern</li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/*/ingredients/li/thing[text()='VFEM2_AlocasiaLeaves']</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/*/ingredients/li/thing[text()='VFEM2_AlocasiaLeaves']</xpath>
+      <value>
+        <thing>FCP_Raw_Mutated_Fern</thing>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/*/ingredients/li/filter/thingDefs/li[text()='VFEM2_AstragalusFlowers']</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/*/ingredients/li/filter/thingDefs/li[text()='VFEM2_AstragalusFlowers']</xpath>
+      <value>
+        <li>FCP_Raw_Broc_Flower</li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/*/fixedIngredientFilter/thingDefs/li[text()='VFEM2_AstragalusFlowers']</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/*/fixedIngredientFilter/thingDefs/li[text()='VFEM2_AstragalusFlowers']</xpath>
+      <value>
+        <li>FCP_Raw_Broc_Flower</li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/*/defaultIngredientFilter/thingDefs/li[text()='VFEM2_AstragalusFlowers']</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/*/defaultIngredientFilter/thingDefs/li[text()='VFEM2_AstragalusFlowers']</xpath>
+      <value>
+        <li>FCP_Raw_Broc_Flower</li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/*/ingredients/li/thing[text()='VFEM2_AstragalusFlowers']</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/*/ingredients/li/thing[text()='VFEM2_AstragalusFlowers']</xpath>
+      <value>
+        <thing>FCP_Raw_Broc_Flower</thing>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/*/ingredients/li/filter/thingDefs/li[text()='VFEM2_CliviaPetals']</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/*/ingredients/li/filter/thingDefs/li[text()='VFEM2_CliviaPetals']</xpath>
+      <value>
+        <li>FCP_Raw_Carrot_Flower</li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/*/fixedIngredientFilter/thingDefs/li[text()='VFEM2_CliviaPetals']</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/*/fixedIngredientFilter/thingDefs/li[text()='VFEM2_CliviaPetals']</xpath>
+      <value>
+        <li>FCP_Raw_Carrot_Flower</li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/*/defaultIngredientFilter/thingDefs/li[text()='VFEM2_CliviaPetals']</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/*/defaultIngredientFilter/thingDefs/li[text()='VFEM2_CliviaPetals']</xpath>
+      <value>
+        <li>FCP_Raw_Carrot_Flower</li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/*/ingredients/li/thing[text()='VFEM2_CliviaPetals']</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/*/ingredients/li/thing[text()='VFEM2_CliviaPetals']</xpath>
+      <value>
+        <thing>FCP_Raw_Carrot_Flower</thing>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/*/ingredients/li/filter/thingDefs/li[text()='VFEM2_RafflesiaLeaves']</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/*/ingredients/li/filter/thingDefs/li[text()='VFEM2_RafflesiaLeaves']</xpath>
+      <value>
+        <li>FCP_Raw_Mutated_Fern</li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/*/fixedIngredientFilter/thingDefs/li[text()='VFEM2_RafflesiaLeaves']</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/*/fixedIngredientFilter/thingDefs/li[text()='VFEM2_RafflesiaLeaves']</xpath>
+      <value>
+        <li>FCP_Raw_Mutated_Fern</li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/*/defaultIngredientFilter/thingDefs/li[text()='VFEM2_RafflesiaLeaves']</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/*/defaultIngredientFilter/thingDefs/li[text()='VFEM2_RafflesiaLeaves']</xpath>
+      <value>
+        <li>FCP_Raw_Mutated_Fern</li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/*/ingredients/li/thing[text()='VFEM2_RafflesiaLeaves']</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/*/ingredients/li/thing[text()='VFEM2_RafflesiaLeaves']</xpath>
+      <value>
+        <thing>FCP_Raw_Mutated_Fern</thing>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/*/ingredients/li/filter/thingDefs/li[text()='VFEM2_RawGrapes']</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/*/ingredients/li/filter/thingDefs/li[text()='VFEM2_RawGrapes']</xpath>
+      <value>
+        <li>FCP_Raw_Mutfruit</li>
+        <li>FCP_Raw_Tarberry</li>
+        <li>FCP_Raw_Cranberry</li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/*/fixedIngredientFilter/thingDefs/li[text()='VFEM2_RawGrapes']</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/*/fixedIngredientFilter/thingDefs/li[text()='VFEM2_RawGrapes']</xpath>
+      <value>
+        <li>FCP_Raw_Mutfruit</li>
+        <li>FCP_Raw_Tarberry</li>
+        <li>FCP_Raw_Cranberry</li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/*/defaultIngredientFilter/thingDefs/li[text()='VFEM2_RawGrapes']</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/*/defaultIngredientFilter/thingDefs/li[text()='VFEM2_RawGrapes']</xpath>
+      <value>
+        <li>FCP_Raw_Mutfruit</li>
+        <li>FCP_Raw_Tarberry</li>
+        <li>FCP_Raw_Cranberry</li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/*/ingredients/li/thing[text()='VFEM2_RawGrapes']</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/*/ingredients/li/thing[text()='VFEM2_RawGrapes']</xpath>
+      <value>
+        <thing>FCP_Raw_Mutfruit</thing>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/*/ingredients/li/filter/thingDefs/li[text()='RawBerries']</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/*/ingredients/li/filter/thingDefs/li[text()='RawBerries']</xpath>
+      <value>
+        <li>FCP_Raw_Cranberry</li>
+        <li>FCP_Raw_Tarberry</li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/*/fixedIngredientFilter/thingDefs/li[text()='RawBerries']</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/*/fixedIngredientFilter/thingDefs/li[text()='RawBerries']</xpath>
+      <value>
+        <li>FCP_Raw_Cranberry</li>
+        <li>FCP_Raw_Tarberry</li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/*/defaultIngredientFilter/thingDefs/li[text()='RawBerries']</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/*/defaultIngredientFilter/thingDefs/li[text()='RawBerries']</xpath>
+      <value>
+        <li>FCP_Raw_Cranberry</li>
+        <li>FCP_Raw_Tarberry</li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/*/ingredients/li/thing[text()='RawBerries']</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/*/ingredients/li/thing[text()='RawBerries']</xpath>
+      <value>
+        <thing>FCP_Raw_Cranberry</thing>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/*/ingredients/li/filter/thingDefs/li[text()='RawFungus']</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/*/ingredients/li/filter/thingDefs/li[text()='RawFungus']</xpath>
+      <value>
+        <li>FCP_Raw_Glowing_Mushroom</li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/*/fixedIngredientFilter/thingDefs/li[text()='RawFungus']</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/*/fixedIngredientFilter/thingDefs/li[text()='RawFungus']</xpath>
+      <value>
+        <li>FCP_Raw_Glowing_Mushroom</li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/*/defaultIngredientFilter/thingDefs/li[text()='RawFungus']</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/*/defaultIngredientFilter/thingDefs/li[text()='RawFungus']</xpath>
+      <value>
+        <li>FCP_Raw_Glowing_Mushroom</li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/*/ingredients/li/thing[text()='RawFungus']</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/*/ingredients/li/thing[text()='RawFungus']</xpath>
+      <value>
+        <thing>FCP_Raw_Glowing_Mushroom</thing>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/*/ingredients/li/filter/thingDefs/li[text()='VFEM2_RawGlowstool']</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/*/ingredients/li/filter/thingDefs/li[text()='VFEM2_RawGlowstool']</xpath>
+      <value>
+        <li>FCP_Raw_Glowing_Mushroom</li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/*/fixedIngredientFilter/thingDefs/li[text()='VFEM2_RawGlowstool']</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/*/fixedIngredientFilter/thingDefs/li[text()='VFEM2_RawGlowstool']</xpath>
+      <value>
+        <li>FCP_Raw_Glowing_Mushroom</li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/*/defaultIngredientFilter/thingDefs/li[text()='VFEM2_RawGlowstool']</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/*/defaultIngredientFilter/thingDefs/li[text()='VFEM2_RawGlowstool']</xpath>
+      <value>
+        <li>FCP_Raw_Glowing_Mushroom</li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/*/ingredients/li/thing[text()='VFEM2_RawGlowstool']</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/*/ingredients/li/thing[text()='VFEM2_RawGlowstool']</xpath>
+      <value>
+        <thing>FCP_Raw_Glowing_Mushroom</thing>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/*/ingredients/li/filter/thingDefs/li[text()='VCE_RawPepper']</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/*/ingredients/li/filter/thingDefs/li[text()='VCE_RawPepper']</xpath>
+      <value>
+        <li>FCP_Raw_Jalapeno</li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/*/fixedIngredientFilter/thingDefs/li[text()='VCE_RawPepper']</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/*/fixedIngredientFilter/thingDefs/li[text()='VCE_RawPepper']</xpath>
+      <value>
+        <li>FCP_Raw_Jalapeno</li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/*/defaultIngredientFilter/thingDefs/li[text()='VCE_RawPepper']</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/*/defaultIngredientFilter/thingDefs/li[text()='VCE_RawPepper']</xpath>
+      <value>
+        <li>FCP_Raw_Jalapeno</li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/*/ingredients/li/thing[text()='VCE_RawPepper']</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/*/ingredients/li/thing[text()='VCE_RawPepper']</xpath>
+      <value>
+        <thing>FCP_Raw_Jalapeno</thing>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/*/ingredients/li/filter/thingDefs/li[text()='RawPotatoes']</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/*/ingredients/li/filter/thingDefs/li[text()='RawPotatoes']</xpath>
+      <value>
+        <li>FCP_Raw_Tato</li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/*/fixedIngredientFilter/thingDefs/li[text()='RawPotatoes']</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/*/fixedIngredientFilter/thingDefs/li[text()='RawPotatoes']</xpath>
+      <value>
+        <li>FCP_Raw_Tato</li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/*/defaultIngredientFilter/thingDefs/li[text()='RawPotatoes']</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/*/defaultIngredientFilter/thingDefs/li[text()='RawPotatoes']</xpath>
+      <value>
+        <li>FCP_Raw_Tato</li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/*/ingredients/li/thing[text()='RawPotatoes']</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/*/ingredients/li/thing[text()='RawPotatoes']</xpath>
+      <value>
+        <thing>FCP_Raw_Tato</thing>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/*/ingredients/li/filter/thingDefs/li[text()='VCE_RawTomatoes']</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/*/ingredients/li/filter/thingDefs/li[text()='VCE_RawTomatoes']</xpath>
+      <value>
+        <li>FCP_Raw_Tato</li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/*/fixedIngredientFilter/thingDefs/li[text()='VCE_RawTomatoes']</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/*/fixedIngredientFilter/thingDefs/li[text()='VCE_RawTomatoes']</xpath>
+      <value>
+        <li>FCP_Raw_Tato</li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/*/defaultIngredientFilter/thingDefs/li[text()='VCE_RawTomatoes']</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/*/defaultIngredientFilter/thingDefs/li[text()='VCE_RawTomatoes']</xpath>
+      <value>
+        <li>FCP_Raw_Tato</li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/*/ingredients/li/thing[text()='VCE_RawTomatoes']</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/*/ingredients/li/thing[text()='VCE_RawTomatoes']</xpath>
+      <value>
+        <thing>FCP_Raw_Tato</thing>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/*/ingredients/li/filter/thingDefs/li[text()='VBE_RawMint']</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/*/ingredients/li/filter/thingDefs/li[text()='VBE_RawMint']</xpath>
+      <value>
+        <li>FCP_Raw_Carrot_Flower</li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/*/fixedIngredientFilter/thingDefs/li[text()='VBE_RawMint']</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/*/fixedIngredientFilter/thingDefs/li[text()='VBE_RawMint']</xpath>
+      <value>
+        <li>FCP_Raw_Carrot_Flower</li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/*/defaultIngredientFilter/thingDefs/li[text()='VBE_RawMint']</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/*/defaultIngredientFilter/thingDefs/li[text()='VBE_RawMint']</xpath>
+      <value>
+        <li>FCP_Raw_Carrot_Flower</li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/*/ingredients/li/thing[text()='VBE_RawMint']</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/*/ingredients/li/thing[text()='VBE_RawMint']</xpath>
+      <value>
+        <thing>FCP_Raw_Carrot_Flower</thing>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/*/ingredients/li/filter/thingDefs/li[text()='VCE_RawWasabi']</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/*/ingredients/li/filter/thingDefs/li[text()='VCE_RawWasabi']</xpath>
+      <value>
+        <li>FCP_Raw_Xander_Root</li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/*/fixedIngredientFilter/thingDefs/li[text()='VCE_RawWasabi']</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/*/fixedIngredientFilter/thingDefs/li[text()='VCE_RawWasabi']</xpath>
+      <value>
+        <li>FCP_Raw_Xander_Root</li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/*/defaultIngredientFilter/thingDefs/li[text()='VCE_RawWasabi']</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/*/defaultIngredientFilter/thingDefs/li[text()='VCE_RawWasabi']</xpath>
+      <value>
+        <li>FCP_Raw_Xander_Root</li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/*/ingredients/li/thing[text()='VCE_RawWasabi']</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/*/ingredients/li/thing[text()='VCE_RawWasabi']</xpath>
+      <value>
+        <thing>FCP_Raw_Xander_Root</thing>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/*/ingredients/li/filter/thingDefs/li[text()='RawCorn']</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/*/ingredients/li/filter/thingDefs/li[text()='RawCorn']</xpath>
+      <value>
+        <li>FCP_Raw_Maize</li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/*/fixedIngredientFilter/thingDefs/li[text()='RawCorn']</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/*/fixedIngredientFilter/thingDefs/li[text()='RawCorn']</xpath>
+      <value>
+        <li>FCP_Raw_Maize</li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/*/defaultIngredientFilter/thingDefs/li[text()='RawCorn']</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/*/defaultIngredientFilter/thingDefs/li[text()='RawCorn']</xpath>
+      <value>
+        <li>FCP_Raw_Maize</li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/*/ingredients/li/thing[text()='RawCorn']</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/*/ingredients/li/thing[text()='RawCorn']</xpath>
+      <value>
+        <thing>FCP_Raw_Maize</thing>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/*/ingredients/li/filter/thingDefs/li[text()='VCE_RawBuckwheat']</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/*/ingredients/li/filter/thingDefs/li[text()='VCE_RawBuckwheat']</xpath>
+      <value>
+        <li>FCP_Raw_Razorgrain</li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/*/fixedIngredientFilter/thingDefs/li[text()='VCE_RawBuckwheat']</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/*/fixedIngredientFilter/thingDefs/li[text()='VCE_RawBuckwheat']</xpath>
+      <value>
+        <li>FCP_Raw_Razorgrain</li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/*/defaultIngredientFilter/thingDefs/li[text()='VCE_RawBuckwheat']</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/*/defaultIngredientFilter/thingDefs/li[text()='VCE_RawBuckwheat']</xpath>
+      <value>
+        <li>FCP_Raw_Razorgrain</li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/*/ingredients/li/thing[text()='VCE_RawBuckwheat']</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/*/ingredients/li/thing[text()='VCE_RawBuckwheat']</xpath>
+      <value>
+        <thing>FCP_Raw_Razorgrain</thing>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/*/ingredients/li/filter/thingDefs/li[.=preceding-sibling::li]</xpath>
+    <match Class="PatchOperationRemove">
+      <xpath>/Defs/*/ingredients/li/filter/thingDefs/li[.=preceding-sibling::li]</xpath>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/*/fixedIngredientFilter/thingDefs/li[.=preceding-sibling::li]</xpath>
+    <match Class="PatchOperationRemove">
+      <xpath>/Defs/*/fixedIngredientFilter/thingDefs/li[.=preceding-sibling::li]</xpath>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/*/ingredients/li/filter/thingDefs/li[text()='VBE_MintLeaves']</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/*/ingredients/li/filter/thingDefs/li[text()='VBE_MintLeaves']</xpath>
+      <value>
+        <li>FCP_Raw_Carrot_Flower</li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/*/fixedIngredientFilter/thingDefs/li[text()='VBE_MintLeaves']</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/*/fixedIngredientFilter/thingDefs/li[text()='VBE_MintLeaves']</xpath>
+      <value>
+        <li>FCP_Raw_Carrot_Flower</li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/*/defaultIngredientFilter/thingDefs/li[text()='VBE_MintLeaves']</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/*/defaultIngredientFilter/thingDefs/li[text()='VBE_MintLeaves']</xpath>
+      <value>
+        <li>FCP_Raw_Carrot_Flower</li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/*/ingredients/li/thing[text()='VBE_MintLeaves']</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/*/ingredients/li/thing[text()='VBE_MintLeaves']</xpath>
+      <value>
+        <thing>FCP_Raw_Carrot_Flower</thing>
+      </value>
+    </match>
+  </Operation>
+</Patch>

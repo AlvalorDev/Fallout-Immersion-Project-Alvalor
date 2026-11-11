@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <RobCo_Gene_SynthComponents.label>Synthetic Mind</RobCo_Gene_SynthComponents.label>
+  <RobCo_Gene_SynthComponents.description>A synthetic mind with a 2% daily chance of losing one remaining synth-function gene. Once no function genes remain, the next event causes a Memory Reset. The body retains strong disease resistance, toxic-gas immunity, a 25-percentage-point pain reduction and modest physical improvements.</RobCo_Gene_SynthComponents.description>
+  <RobCo_Gene_Courser.label>Augmented Reality</RobCo_Gene_Courser.label>
+  <RobCo_Gene_Courser.description>A rare Courser-grade archite controller. It grants a 75-percentage-point pain reduction, 75% more body health, double melee damage, greatly improved manipulation, movement, sight and consciousness, strong disease resistance and toxic-gas immunity. With Dreadfully Distinct, pain is reduced to zero. Its synth functions never decay.</RobCo_Gene_Courser.description>
+  <RobCo_Gene_DreadfullyDistinct.description>A synthetic nervous system reduces pain by 25 percentage points. This adds to the archogene reduction: normal synths reach 50% pain, Coursers reach zero pain, and awakened Gen-3 synths without this gene retain 75% pain. Normal drug addiction, tolerance and overdose are prevented.</RobCo_Gene_DreadfullyDistinct.description>
+</LanguageData>

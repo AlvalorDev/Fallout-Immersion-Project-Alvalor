@@ -4,6 +4,7 @@
 	<ThingDef Name="RobCo_CyberdogBase" ParentName="BaseMechanoid" Abstract="True">
 		<statBases>
 			<MarketValue>2100</MarketValue>
+			<Mass>52.3256</Mass>
 			<MoveSpeed>5.0</MoveSpeed>
 			<ArmorRating_Blunt>0.40</ArmorRating_Blunt>
 			<ArmorRating_Sharp>0.80</ArmorRating_Sharp>

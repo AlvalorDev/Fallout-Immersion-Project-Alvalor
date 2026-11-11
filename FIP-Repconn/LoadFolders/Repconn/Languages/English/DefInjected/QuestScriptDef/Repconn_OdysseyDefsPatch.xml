@@ -11,31 +11,31 @@ Inspect the engine to make use of it.</MechanoidSignal.questDescriptionRules.rul
 The engine includes instrumentation that passively scans for compatible pre-war components. Recovering those components will let you upgrade the Hellion over time.</GravEngine.questDescriptionRules.rulesStrings.0>
   <Gravcore_MechanoidRelay.questDescriptionRules.rulesStrings.0>questDescription-&gt;You have detected the signal of a reactor core. It is powering a relay that is part of a huge robot communication network.
       You can disassemble the relay, but the process will take days to complete. The relay itself will be heavily defended by robots.
-Recover reactor cores and airframe panels to expand your Hellion.</Gravcore_MechanoidRelay.questDescriptionRules.rulesStrings.0>
+Recover reactor cores and Saturnite to expand your Hellion.</Gravcore_MechanoidRelay.questDescriptionRules.rulesStrings.0>
   <Gravcore_MechanoidRelay.questContentRules.rulesStrings.1>letterTextMapGenerated-&gt;A robot relay is nearby, powered by a reactor core.
 The relay is currently protected by nearby stabilizers. Extract the reactor core by first hacking or destroying all the stabilizers.
 Be careful, destroying a stabilizer will prompt a defensive response. Hacking is a slower but safer option.</Gravcore_MechanoidRelay.questContentRules.rulesStrings.1>
   <Gravcore_InsectLair.questDescriptionRules.rulesStrings.0>questDescription-&gt;You have detected the signal of a reactor core. The source lies in a cave system deep underground. The entrance is marked on the world map.
 Subterranean caves can be extremely dangerous and may take days to explore.
-Recover reactor cores and airframe panels to expand your Hellion.</Gravcore_InsectLair.questDescriptionRules.rulesStrings.0>
+Recover reactor cores and Saturnite to expand your Hellion.</Gravcore_InsectLair.questDescriptionRules.rulesStrings.0>
   <Gravcore_AncientReactor.questDescriptionRules.rulesStrings.0>questDescription-&gt;You have detected the signal of a reactor core. The source originates from an ancient decaying reactor. The location is marked on the world map.
 Cracks in the reactor's shielding are leaking harmful material, bathing the nearby area in toxic fallout. The reactor itself will be heavily guarded by ancient security systems.
-Recover reactor cores and airframe panels to expand your Hellion.</Gravcore_AncientReactor.questDescriptionRules.rulesStrings.0>
+Recover reactor cores and Saturnite to expand your Hellion.</Gravcore_AncientReactor.questDescriptionRules.rulesStrings.0>
   <Gravcore_OrbitalMechanoidPlatform.questDescriptionRules.rulesStrings.0>questDescription-&gt;You have detected the signal of a reactor core. The source is an orbital robot platform. Scans reveal a heavy defensive presence.
 You can travel to orbital platforms using the Hellion, shuttles, or transport pods.
 Be careful, orbital locations are extremely dangerous. Equip your colonists with vacsuits. Plan your return trip, as living in orbit for long periods is very difficult.</Gravcore_OrbitalMechanoidPlatform.questDescriptionRules.rulesStrings.0>
   <Gravcore_AncientStockpile.questDescriptionRules.rulesStrings.0>questDescription-&gt;You have detected the signal of a reactor core. The source originates from an ancient underground stockpile. The location is marked on the world map.
 Underground stockpiles must be hacked to enter. This process can take days to complete.
-Recover reactor cores and airframe panels to expand your Hellion.</Gravcore_AncientStockpile.questDescriptionRules.rulesStrings.0>
+Recover reactor cores and Saturnite to expand your Hellion.</Gravcore_AncientStockpile.questDescriptionRules.rulesStrings.0>
   <Gravcore_CrashedMechanoidPlatform.questDescriptionRules.rulesStrings.0>questDescription-&gt;You have detected the signal of a reactor core. The source is coming from the wreckage of a crashed orbital platform.
 Scans reveal a heavy robot presence.
-Recover reactor cores and airframe panels to expand your Hellion.</Gravcore_CrashedMechanoidPlatform.questDescriptionRules.rulesStrings.0>
+Recover reactor cores and Saturnite to expand your Hellion.</Gravcore_CrashedMechanoidPlatform.questDescriptionRules.rulesStrings.0>
   <Gravcore_OrbitalAncientPlatform.questDescriptionRules.rulesStrings.0>questDescription-&gt;You have detected the signal of a reactor core. The source is coming from an abandoned orbital platform.
 You can travel to orbital platforms using the Hellion, shuttles, or transport pods.
 Be careful, orbital locations are extremely dangerous. Equip your colonists with vacsuits. Plan your return trip, as living in orbit for long periods is very difficult.</Gravcore_OrbitalAncientPlatform.questDescriptionRules.rulesStrings.0>
   <Gravcore_FrozenTerraformer.questDescriptionRules.rulesStrings.0>questDescription-&gt;You have detected the signal of a reactor core. The core is powering a malfunctioning ancient terraformer. Its location is marked on the world map.
 The terraformer is cooling the local region to dangerously low temperatures. Be prepared for cold weather and a long stay.
-Recover reactor cores and airframe panels to expand your Hellion.</Gravcore_FrozenTerraformer.questDescriptionRules.rulesStrings.0>
+Recover reactor cores and Saturnite to expand your Hellion.</Gravcore_FrozenTerraformer.questDescriptionRules.rulesStrings.0>
   <Gravcore_Mechhive.questDescriptionRules.rulesStrings.0>questDescription-&gt;You have detected a huge Hellion-systems energy spike originating from a US Automated Aerospace Defense command hub in orbit. Its location is marked on the world map.
       This command hub coordinates the defense network's robots and orbital batteries around the planet. Shutting it down will disable the automated war machine. Alternatively, you may be able to use the command hub for your own purposes.
       The command hub is defended with anti-aircraft weapons. Build a signal jammer before approaching it.

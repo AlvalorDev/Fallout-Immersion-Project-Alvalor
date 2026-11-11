@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/FactionDef[defName="FCP_Faction_BoS_Player"]</xpath>
+    <value>
+      <xenotypeSet>
+        <xenotypeChances>
+          <WestTek_Xenotype_PureHumans MayRequire="FIP.WestTek">0.65</WestTek_Xenotype_PureHumans>
+          <WestTek_Xenotype_Atlantic MayRequire="FIP.WestTek">0.2</WestTek_Xenotype_Atlantic>
+          <WestTek_Xenotype_VaultDweller MayRequire="FIP.WestTek">0.15</WestTek_Xenotype_VaultDweller>
+        </xenotypeChances>
+      </xenotypeSet>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/FactionDef[defName="FCP_Faction_BoS_Lyons_Pride_Remnants_Player"]</xpath>
+    <value>
+      <xenotypeSet>
+        <xenotypeChances>
+          <WestTek_Xenotype_PureHumans MayRequire="FIP.WestTek">0.5</WestTek_Xenotype_PureHumans>
+          <WestTek_Xenotype_Atlantic MayRequire="FIP.WestTek">0.35</WestTek_Xenotype_Atlantic>
+          <WestTek_Xenotype_VaultDweller MayRequire="FIP.WestTek">0.15</WestTek_Xenotype_VaultDweller>
+        </xenotypeChances>
+      </xenotypeSet>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/FactionDef[defName="FCP_Faction_BoS_Outcast_Remnants_Player"]</xpath>
+    <value>
+      <xenotypeSet>
+        <xenotypeChances>
+          <WestTek_Xenotype_PureHumans MayRequire="FIP.WestTek">0.65</WestTek_Xenotype_PureHumans>
+          <WestTek_Xenotype_Atlantic MayRequire="FIP.WestTek">0.25</WestTek_Xenotype_Atlantic>
+          <WestTek_Xenotype_VaultDweller MayRequire="FIP.WestTek">0.1</WestTek_Xenotype_VaultDweller>
+        </xenotypeChances>
+      </xenotypeSet>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/FactionDef[defName="FCP_Faction_BoS_Mojave_Player"]</xpath>
+    <value>
+      <xenotypeSet>
+        <xenotypeChances>
+          <WestTek_Xenotype_PureHumans MayRequire="FIP.WestTek">0.65</WestTek_Xenotype_PureHumans>
+          <WestTek_Xenotype_Atlantic MayRequire="FIP.WestTek">0.2</WestTek_Xenotype_Atlantic>
+          <WestTek_Xenotype_VaultDweller MayRequire="FIP.WestTek">0.15</WestTek_Xenotype_VaultDweller>
+        </xenotypeChances>
+      </xenotypeSet>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/FactionDef[defName="FCP_Faction_BoS_Appalachia_Player"]</xpath>
+    <value>
+      <xenotypeSet>
+        <xenotypeChances>
+          <WestTek_Xenotype_PureHumans MayRequire="FIP.WestTek">0.65</WestTek_Xenotype_PureHumans>
+          <WestTek_Xenotype_Atlantic MayRequire="FIP.WestTek">0.2</WestTek_Xenotype_Atlantic>
+          <WestTek_Xenotype_VaultDweller MayRequire="FIP.WestTek">0.15</WestTek_Xenotype_VaultDweller>
+        </xenotypeChances>
+      </xenotypeSet>
+    </value>
+  </Operation>
+</Patch>

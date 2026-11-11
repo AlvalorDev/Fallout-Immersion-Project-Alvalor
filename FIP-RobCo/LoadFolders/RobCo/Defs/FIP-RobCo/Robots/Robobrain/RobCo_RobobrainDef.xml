@@ -4,6 +4,7 @@
 	<ThingDef Name="RobCo_RobobrainBase" ParentName="BaseMechanoid" Abstract="True">
 		<statBases>
 			<MarketValue>2800</MarketValue>
+			<Mass>75</Mass>
 			<MoveSpeed>4.2</MoveSpeed>
 			<ArmorRating_Blunt>0.40</ArmorRating_Blunt>
 			<ArmorRating_Sharp>0.80</ArmorRating_Sharp>

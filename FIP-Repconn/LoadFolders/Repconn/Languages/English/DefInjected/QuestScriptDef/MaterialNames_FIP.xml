@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <VGE_OpportunitySite_SolidCoreAsteroid.questDescriptionRules.rulesStrings.0>questDescription-&gt; [discoveryMethod] the location of a solid-core asteroid orbiting the planet. Its shell is dense Moonstone, but within lies a core of [resource] waiting to be mined.  Asteroids like these usually remain in deep space, but this one has drifted into low orbit. It is only a matter of time before someone else claims it.  You can reach the asteroid with transport pods, shuttles, or a gravship. Equip your colonists with sufficient orbital apparel before departing.</VGE_OpportunitySite_SolidCoreAsteroid.questDescriptionRules.rulesStrings.0>
+  <VGE_OpportunitySite_VacstoneMeteor.questNameRules.rulesStrings.0>questName-&gt;Moonstone Meteor</VGE_OpportunitySite_VacstoneMeteor.questNameRules.rulesStrings.0>
+</LanguageData>

@@ -4,6 +4,7 @@
 	<ThingDef Name="RobCo_AssaultronBase" ParentName="BaseMechanoid" Abstract="True">
 		<statBases>
 			<MarketValue>3000</MarketValue>
+			<Mass>60</Mass>
 			<MoveSpeed>4.6</MoveSpeed>
 			<ArmorRating_Blunt>0.40</ArmorRating_Blunt>
 			<ArmorRating_Sharp>0.80</ArmorRating_Sharp>
@@ -220,11 +221,14 @@
 		<defName>RobCo_AssaultronSheepsquatch</defName>
 		<label>sheepsquatch</label>
 		<description>A heavily modified Assaultron chassis built to resemble the legendary Sheepsquatch cryptid of Appalachian folklore. Larger than a standard Assaultron and fitted with an uprated head laser, it was likely constructed as an intimidation tool by whoever had access to a robotics workbench and a dark sense of humor.</description>
+		<statBases>
+			<Mass>76.9231</Mass>
+		</statBases>
 		<race>
 			<body>RobCo_Assaultron</body>
 			<intelligence>ToolUser</intelligence>
 			<thinkTreeMain>Mechanoid</thinkTreeMain>
-			<baseBodySize>1.0</baseBodySize>
+			<baseBodySize>1.3</baseBodySize>
 			<baseHealthScale>4.5</baseHealthScale>
 			<mechWeightClass>Medium</mechWeightClass>
 		</race>

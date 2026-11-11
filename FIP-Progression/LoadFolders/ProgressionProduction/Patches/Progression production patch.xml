@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Patch>
+
+  <Operation Class="PatchOperationAddModExtension">
+    <xpath>Defs/ResearchProjectDef[defName="Ferny_ResearchBench"]</xpath>
+    <value>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>Medieval Overhaul</li>
+    </mods>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationAddModExtension">
+          <xpath>Defs/ResearchProjectDef[defName="Ferny_AdvancedResearchBench"]</xpath>
+          <value>
+          </value>
+        </li>
+        <li Class="PatchOperationAddModExtension">
+          <xpath>Defs/ResearchProjectDef[defName="Ferny_Workbench"]</xpath>
+          <value>
+          </value>
+        </li>
+        <li Class="PatchOperationAddModExtension">
+          <xpath>Defs/ResearchProjectDef[defName="Ferny_IndustrialSmithing"]</xpath>
+          <value>
+          </value>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+
+</Patch>
